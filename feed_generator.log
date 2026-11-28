@@ -17345,3 +17345,10 @@ Successfully scraped: 272/272 vehicles
 2026-11-28 06:05:13,889 [ERROR] Error reading sitemap 1: 403 Client Error: Forbidden for url: https://www.rohneselmer.no/sitemap-vehicle-stock-1.xml
 2026-11-28 06:05:13,889 [INFO] Total vehicle URLs found: 0
 2026-11-28 06:05:13,889 [ERROR] No vehicle URLs found. Exiting.
+2026-11-28 16:35:02,595 [INFO] ============================================================
+2026-11-28 16:35:02,595 [INFO] Feed generation started: 2026-11-28 16:35:02.595718
+2026-11-28 16:35:02,595 [INFO] ============================================================
+2026-11-28 16:35:02,595 [INFO] Reading sitemap: https://www.rohneselmer.no/sitemap-vehicle-stock-1.xml
+2026-11-28 16:35:02,642 [ERROR] Error reading sitemap 1: 403 Client Error: Forbidden for url: https://www.rohneselmer.no/sitemap-vehicle-stock-1.xml
+2026-11-28 16:35:02,642 [INFO] Total vehicle URLs found: 0
+2026-11-28 16:35:02,643 [ERROR] No vehicle URLs found. Exiting.
