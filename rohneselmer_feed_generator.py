@@ -53,34 +53,25 @@ logging.basicConfig(
 )
 log = logging.getLogger(__name__)
 
+import os as _os
+
 HEADERS = {
     "User-Agent": "Amidays-FeedBot/1.0 (feed@amidays.com)",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
-    "Accept-Language": "nb-NO,nb;q=0.9,no;q=0.8,en-US;q=0.7,en;q=0.6",
-    
-    "Connection": "keep-alive",
-    "Upgrade-Insecure-Requests": "1",
-    "Sec-Fetch-Dest": "document",
-    "Sec-Fetch-Mode": "navigate",
-    "Sec-Fetch-Site": "none",
-    "Sec-Fetch-User": "?1",
-    "Cache-Control": "max-age=0",
-    "sec-ch-ua": '"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"',
-    "sec-ch-ua-mobile": "?0",
-    "sec-ch-ua-platform": '"macOS"',
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "nb-NO,nb;q=0.9,en;q=0.5",
 }
+_FEED_KEY = _os.environ.get("AMIDAYS_FEED_KEY", "").strip()
+if _FEED_KEY:
+    HEADERS["X-Amidays-Key"] = _FEED_KEY
+
 
 def make_session():
-    """Create a requests session that mimics a real browser."""
+    """Session med bot-identitet. Ingen forsidebesok og ingen browser-headers."""
     import requests as req
     session = req.Session()
     session.headers.update(HEADERS)
-    # Visit homepage first to get cookies
-    try:
-        session.get("https://www.rohneselmer.no", timeout=15)
-    except Exception:
-        pass
     return session
+
 
 SESSION = make_session()
 
@@ -96,7 +87,12 @@ def get_all_vehicle_urls():
         sitemap_url = SITEMAP_BASE.format(i)
         log.info(f"Reading sitemap: {sitemap_url}")
         try:
-            r = SESSION.get(sitemap_url, timeout=15)
+            r = SESSION.get(sitemap_url, timeout=15, allow_redirects=False)
+            log.info("  HTTP %s cf-ray=%s", r.status_code, r.headers.get("cf-ray", "-"))
+            if 300 <= r.status_code < 400:
+                log.error("  Sitemap ga redirect (%s), hopper over: %s", r.status_code, sitemap_url)
+                time.sleep(5)
+                continue
             if r.status_code == 404:
                 log.info(f"Sitemap {i} not found — stopping.")
                 break
@@ -359,7 +355,11 @@ def extract_description(soup, fallback_title):
 def scrape_vehicle(url):
     """Scrape all available data from a car listing page."""
     try:
-        r = SESSION.get(url, timeout=20)
+        r = SESSION.get(url, timeout=20, allow_redirects=False)
+        log.info("  HTTP %s cf-ray=%s", r.status_code, r.headers.get("cf-ray", "-"))
+        if 300 <= r.status_code < 400:
+            log.info("  Solgt (redirect %s til %s), hopper over", r.status_code, r.headers.get("Location", "-"))
+            return None
         r.raise_for_status()
     except Exception as e:
         log.error(f"Failed to fetch {url}: {e}")
@@ -727,7 +727,7 @@ def main():
     urls = get_all_vehicle_urls()
     if not urls:
         log.error("No vehicle URLs found. Exiting.")
-        return
+        raise SystemExit(1)
 
     # Step 2: Scrape each listing
     vehicles = []
