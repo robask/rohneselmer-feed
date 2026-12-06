@@ -801,86 +801,6 @@
     <vin>WDD1173421N223971</vin>
   </listing>
   <listing>
-    <vehicle_id>1220014</vehicle_id>
-    <title>2020 Volkswagen Golf e-Golf</title>
-    <description>Lettkjørt og snerten bil med stillegående drift og høy komfort! Perfekt pendlerbil, bybil, eller bare en bil nummer to. Akkurat denne er leveringsklar på dagen hos RøhneSelmer Lier!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1220014/1099/volkswagen-golf-e-golf</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_e81a7138-9de1-4a6c-8adf-e3c66266bd51.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1220014_76993a0c-574d-46fb-81a6-315842508736.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_e81a7138-9de1-4a6c-8adf-e3c66266bd51.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_32cfed1a-b378-4d23-9e31-509bc7710d03.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_4c18122c-fd1f-4b34-9d42-d7d7d659d354.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_9f28ba62-3fd6-472c-b8b7-5b4bc89e9a1d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_21d3e422-6c4b-4c4d-af48-287d26bf7054.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_e7b83c11-17fd-4a82-a99a-c8be55431c28.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_b0e9ef34-af8a-4c47-a060-aeada882277f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220014_5e5c533b-9279-4829-a8bc-f47879a28d21.jpg?s=1024</url></image>
-    <make>Volkswagen</make>
-    <model>Golf e-Golf</model>
-    <year>2020</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>139900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>101400</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Svart</exterior_color>
-    <vin>WVWZZZAUZL8906085</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1220167</vehicle_id>
-    <title>2019 Ford Mondeo Mondeo Stasjonsvogn Hybrid</title>
-    <description>Populær og romslig mild hybrid stasjonsvogn med omfattende utstyrsliste og helt riktig oppsett står leveringsklar hos oss, RøhneSelmer bruktbil Lier!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1220167/1099/ford-mondeo-mondeo-stasjonsvogn-hybrid</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_61ad6bf7-b72a-413b-b9f7-91628900f4cd.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1220167_e3314251-4db6-4107-9a9e-7ecfb6bc97fa.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_61ad6bf7-b72a-413b-b9f7-91628900f4cd.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_aa223696-d6db-4f80-aa62-b83d3dc9b6aa.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_0c2764b5-95ad-41f1-ad47-2c9e7f4e2fed.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_c6070ae8-59c0-454d-9a2c-5d1a89c2aa13.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_9a8d82c2-4763-48d9-8823-702b852b65c0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_7c15fb49-8c69-4ea7-aac4-e55e2d5f8277.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_0101ff53-a8bd-48fa-a63d-b394533b60b0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_31904f1e-54fa-4b74-a2d6-63f42ac67ac2.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Mondeo Stasjonsvogn Hybrid</model>
-    <year>2019</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>149900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>161550</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Grå</exterior_color>
-    <vin>WF0FXXWPCHKK21306</vin>
-  </listing>
-  <listing>
     <vehicle_id>1219673</vehicle_id>
     <title>2015 Volvo V60 T3</title>
     <description>Folkekjære Volvo V60 med flott utstyrspakke står leveringsklar hos oss, RøhneSelmer Bruktbil avdeling Lier! Bilen er EU-godkjent frem til 31.05.2028</description>
@@ -959,6 +879,46 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Hvit</exterior_color>
     <vin>YV1BW78C0G1357239</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1220167</vehicle_id>
+    <title>2019 Ford Mondeo Mondeo Stasjonsvogn Hybrid</title>
+    <description>Populær og romslig mild hybrid stasjonsvogn med omfattende utstyrsliste og helt riktig oppsett står leveringsklar hos oss, RøhneSelmer bruktbil Lier!</description>
+    <url>https://www.rohneselmer.no/biler/lager/1220167/1099/ford-mondeo-mondeo-stasjonsvogn-hybrid</url>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_61ad6bf7-b72a-413b-b9f7-91628900f4cd.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1220167_e3314251-4db6-4107-9a9e-7ecfb6bc97fa.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_61ad6bf7-b72a-413b-b9f7-91628900f4cd.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_aa223696-d6db-4f80-aa62-b83d3dc9b6aa.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_0c2764b5-95ad-41f1-ad47-2c9e7f4e2fed.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_c6070ae8-59c0-454d-9a2c-5d1a89c2aa13.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_9a8d82c2-4763-48d9-8823-702b852b65c0.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_7c15fb49-8c69-4ea7-aac4-e55e2d5f8277.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_0101ff53-a8bd-48fa-a63d-b394533b60b0.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220167_31904f1e-54fa-4b74-a2d6-63f42ac67ac2.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Mondeo Stasjonsvogn Hybrid</model>
+    <year>2019</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Industrigaten 1</component>
+      <component name="city">Drammen</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">3400</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lierstranda</dealer_name>
+    <price>149900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>161550</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Grå</exterior_color>
+    <vin>WF0FXXWPCHKK21306</vin>
   </listing>
   <listing>
     <vehicle_id>1217640</vehicle_id>
@@ -1041,6 +1001,46 @@
     <vin>WF0JXXWPCJFP04101</vin>
   </listing>
   <listing>
+    <vehicle_id>1219938</vehicle_id>
+    <title>2015 Honda CR-V 1.6 i-DTEC 4WD</title>
+    <description>Honda CR-V står nå leveringsklar i våre lokaler på Lier. Dette er en romslig og praktisk familie-SUV med god bakkeklaring og oversiktlig førermiljø. Bilen leveres med fersk EU-kontroll og har fått byttet både clutch og svinghjul. Her får du en godt fulgt opp bil med hele 11 dokumenterte servicer fra 2016 til mai 2026!</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219938/1099/honda-cr-v-1-6-i-dtec-4wd</url>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_26e14658-f9be-4e55-ba58-df24e3309acb.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219938_48031a8e-514f-4467-8fca-e5fd3b516343.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_26e14658-f9be-4e55-ba58-df24e3309acb.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_233db240-3cc3-49a7-9c40-8f4c0b1d3be4.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_d9a69d1b-3603-4f90-9c34-d68537263a42.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_093dada7-12e6-40cb-b787-71afae6c2361.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_8633d550-5339-4011-a57d-2b514686e5e7.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_e687f38a-2837-4c96-9547-617dd1ee2843.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_7997cd9e-462d-4bae-ba3e-0fa3999e792c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_84a72ae8-15ce-4390-87a5-89c34c2a53e1.jpg?s=1024</url></image>
+    <make>Honda</make>
+    <model>CR-V 1.6 i-DTEC 4WD</model>
+    <year>2015</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Industrigaten 1</component>
+      <component name="city">Drammen</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">3400</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lierstranda</dealer_name>
+    <price>159900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>189680</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>MANUAL</transmission>
+    <fuel_type>DIESEL</fuel_type>
+    <exterior_color>Brun</exterior_color>
+    <vin>SHSRE6790FU506673</vin>
+  </listing>
+  <listing>
     <vehicle_id>1219720</vehicle_id>
     <title>2019 Kia Niro Niro Hybrid</title>
     <description>2019 Kia Niro Hybrid Exclusive står nå leveringsklar i våre lokaler på Lier. Dette er en svært lettkjørt og drivstoffgjerrig kompakt-SUV med selvladende hybridteknologi og smidig automatgirkasse. Bilen er utstyrt med topputgaven Exclusive som byr på blant annet skinninteriør, elektrisk justerbart førersete med minne, ventilasjon og varme i setene foran, JBL lydanlegg, adaptiv cruisekontroll og ryggekamera. En komplett og økonomisk hverdagsbil med lang EU-godkjenning klar for rask levering! EU-godkjent til: 20.12.2027 Utstyrsliste:</description>
@@ -1119,46 +1119,6 @@
     <fuel_type>GASOLINE</fuel_type>
     <exterior_color>Svart</exterior_color>
     <vin>JTMDEREVX0D019613</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1219938</vehicle_id>
-    <title>2015 Honda CR-V 1.6 i-DTEC 4WD</title>
-    <description>Honda CR-V står nå leveringsklar i våre lokaler på Lier. Dette er en romslig og praktisk familie-SUV med god bakkeklaring og oversiktlig førermiljø. Bilen leveres med fersk EU-kontroll og har fått byttet både clutch og svinghjul. Her får du en godt fulgt opp bil med hele 11 dokumenterte servicer fra 2016 til mai 2026!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219938/1099/honda-cr-v-1-6-i-dtec-4wd</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_26e14658-f9be-4e55-ba58-df24e3309acb.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219938_48031a8e-514f-4467-8fca-e5fd3b516343.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_26e14658-f9be-4e55-ba58-df24e3309acb.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_233db240-3cc3-49a7-9c40-8f4c0b1d3be4.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_d9a69d1b-3603-4f90-9c34-d68537263a42.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_093dada7-12e6-40cb-b787-71afae6c2361.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_8633d550-5339-4011-a57d-2b514686e5e7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_e687f38a-2837-4c96-9547-617dd1ee2843.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_7997cd9e-462d-4bae-ba3e-0fa3999e792c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219938_84a72ae8-15ce-4390-87a5-89c34c2a53e1.jpg?s=1024</url></image>
-    <make>Honda</make>
-    <model>CR-V 1.6 i-DTEC 4WD</model>
-    <year>2015</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>159900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>189680</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>MANUAL</transmission>
-    <fuel_type>DIESEL</fuel_type>
-    <exterior_color>Brun</exterior_color>
-    <vin>SHSRE6790FU506673</vin>
   </listing>
   <listing>
     <vehicle_id>1218720</vehicle_id>
@@ -1921,6 +1881,46 @@
     <vin>WBAJJ1108KEF68167</vin>
   </listing>
   <listing>
+    <vehicle_id>1219216</vehicle_id>
+    <title>2020 Mitsubishi Outlander Outlander PHEV</title>
+    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219216/1099/mitsubishi-outlander-outlander-phev</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_32710075-781a-4bf6-963a-e9bd521cece9.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219216_c50a7415-fed2-420e-81bd-7ddb686dd74a.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_32710075-781a-4bf6-963a-e9bd521cece9.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_88fa4e2d-9774-41f0-9be1-a62767025f16.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_b93b016a-9d13-42a5-8d84-7976377f34b8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_195b4d7a-de64-45ca-acab-c5c3a536fc7f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_b18ba78f-56c6-4850-9a2a-0ed567079ca8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_8bb2f6ce-83e3-480d-a850-3b560d5a710f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_9ed36f1b-a5f4-45af-ad11-57536cbbbbc3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_24e40039-4e59-4391-8047-08cd6a142239.jpg?s=1024</url></image>
+    <make>Mitsubishi</make>
+    <model>Outlander PHEV</model>
+    <year>2020</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Oslo</dealer_name>
+    <price>199900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>107000</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Grå</exterior_color>
+    <vin>JMBXDGG3WLZ010468</vin>
+  </listing>
+  <listing>
     <vehicle_id>1219418</vehicle_id>
     <title>2017 Ford S-MAX 2.0 TDCi AWD</title>
     <description>Romslig og praktisk 7-seter med solid fremkommelighet og masse utstyr står leveringsklar hos oss!</description>
@@ -2079,46 +2079,6 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Svart</exterior_color>
     <vin>WDD1760021J675134</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1219216</vehicle_id>
-    <title>2020 Mitsubishi Outlander Outlander PHEV</title>
-    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219216/1099/mitsubishi-outlander-outlander-phev</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_932e4dac-178a-4eb1-b619-791b557568fa.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219216_12d4bcc7-220b-46a5-8c6a-423f8a130b0f.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_932e4dac-178a-4eb1-b619-791b557568fa.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_af067198-1c72-4e25-9a10-fe8910779c9d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_9665764e-ecee-4b88-9157-842b451ae8d5.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_2ec6ad77-1871-495e-8c2d-3eac657f9d3f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_368ec4dc-3bc4-4126-bf2b-724b9a9c663e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_c2248166-23d9-482a-81fc-7993133f0def.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_9131ee96-8d0d-46b1-9e4e-72c49c704352.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219216_03a87331-3446-4116-bdfb-b551b16582fb.jpg?s=1024</url></image>
-    <make>Mitsubishi</make>
-    <model>Outlander PHEV</model>
-    <year>2020</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>208900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>107000</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Grå</exterior_color>
-    <vin>JMBXDGG3WLZ010468</vin>
   </listing>
   <listing>
     <vehicle_id>1219144</vehicle_id>
@@ -3085,16 +3045,16 @@
     <title>2023 Ford Transit Custom 2.0 EcoBlue</title>
     <description>Selges til rimeligere pris, grunnet større bulk på skyvedør. Ford Transit Custom L2 Automat 2023 – Ryggekamera | Automat | Praktisk varebil Meget flott Ford Transit Custom L2 2023 – en praktisk og komfortabel varebil med automatgir, god lasteplass og moderne løsninger. Transit Custom er kjent for gode kjøreegenskaper, høy komfort og smarte praktiske løsninger, noe som gjør den perfekt både til arbeid og lange kjøreturer. L2-utgaven gir ekstra lastekapasitet og fleksibilitet i hverdagen.</description>
     <url>https://www.rohneselmer.no/biler/lager/1214737/1099/ford-transit-custom-2-0-ecoblue</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_fd028991-13ca-49e8-b32d-ec5f9fbfeab9.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1214737_fe33105e-a703-4114-828a-03eba56b542c.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_fd028991-13ca-49e8-b32d-ec5f9fbfeab9.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_d3f19c4a-0b4f-4305-af96-52aa94b2e30d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_86da8d7e-c9a0-457d-87e9-12ac673dc076.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_e7c0b889-df71-452d-93c7-adbdd3d87728.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_67081e69-e8b3-400a-a741-dcf9069d425f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_9b30761a-1b5d-4cbd-b00e-962d7b43930e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_bf243081-7dde-424d-a9f4-2084cce2d659.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_db524692-4594-4cb5-978b-9f4fe09a06ea.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_8eb31b43-1be7-465a-9636-96659213cca8.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1214737_a8a6059b-8e7a-424a-b08f-961801941ce0.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_8eb31b43-1be7-465a-9636-96659213cca8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_073c0b30-85af-431e-8efa-3fedc38c8a55.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_95f01445-dd05-4b63-92a3-c31d68287580.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_a1040a28-f86e-48f3-ae3d-d23ee501766e.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_ba40337d-05ce-42f0-b3fb-354649ef376b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_b8f164c2-302c-48e4-9636-77b655a2157b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_a1a61d9d-2117-4380-a9ae-50d84c8ca1ee.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1214737_2eaf2a29-1170-4afe-a368-f6ea00f81703.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Transit Custom 2.0 EcoBlue</model>
     <year>2023</year>
@@ -3245,16 +3205,16 @@
     <title>2023 Ford Transit Connect 1.5 EcoBlue</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218400/1099/ford-transit-connect-1-5-ecoblue</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_741ce3b5-3a60-4ff2-bd52-258349891fc7.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218400_7a642ed2-a445-46a9-bd08-46e38d723205.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_741ce3b5-3a60-4ff2-bd52-258349891fc7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_3546bc42-18ac-47c1-81cf-2c2a3bef98ae.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_06dd4178-42a6-4865-9de5-06d7ad16543f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_93d7be41-c8da-4dfb-b569-5ac256d537e4.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_fb716e6f-a1ac-42f2-81f1-d8878a3e7327.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_053642bc-7fd7-4731-88e8-347bcf72e4f9.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_9207d6ae-9856-468e-a93c-658675a4f505.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_c407b9cd-5487-4b7f-92cf-179a42a21133.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_5d7a8e70-6b94-4c07-9bd0-5a6d9033ea90.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218400_0aab65d5-14dd-4749-8ce5-c6aef5d68c62.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_5d7a8e70-6b94-4c07-9bd0-5a6d9033ea90.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_0d8c3763-3a8a-424c-9254-5e3793d4bd8e.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_227d7a67-dd25-4279-8033-7176b55255ca.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_a25dc1f3-c6cc-4da5-86ef-9cc50751e90e.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_b1d1fa5d-e318-4c32-826d-163d5f02be99.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_2e3155e9-927d-45a9-8d6b-35115fef3488.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_1947bd27-8be9-4257-89e5-cea3028f94e6.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218400_9f809a91-93c8-4b10-beef-ad9a58d5100f.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Transit Connect 1.5 EcoBlue</model>
     <year>2023</year>
@@ -4001,46 +3961,6 @@
     <vin>6FPPXXMJ2PMM80404</vin>
   </listing>
   <listing>
-    <vehicle_id>1219668</vehicle_id>
-    <title>2023 Ford Kuga Kuga Plug-In Hybrid</title>
-    <description>2023 Ford Kuga 2.5 Duratec Plug-in Hybrid 225HK ST-Line står nå leveringsklar i våre lokaler på Lier. Dette er en romslig og svært drivstoffgjerrig familie-SUV som lar deg kjøre opptil 65 km (WLTP) rent elektrisk i hverdagen, kombinert med fleksibiliteten til en sterk bensinmotor på langtur. Bilen fremstår meget pen i Agate Black Metallic med ST-Line stilpakke og sportsfjæring, og er topputstyrt med blant annet elektrisk innfellbart tilhengerfeste, Bang &amp; Olufsen lydanlegg med 10 høyttalere, Førerassistentpakke, Teknologipakke, Vinterpakke og full app-styring via FordPass. En komplett og velut</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219668/1099/ford-kuga-kuga-plug-in-hybrid</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_5b305ab5-0332-4fb4-ad31-5af2488866e3.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219668_4b093b34-0745-4711-9c49-42cb503c8661.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_5b305ab5-0332-4fb4-ad31-5af2488866e3.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_b2593774-f988-4c1a-a126-b3925214f03d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_6c0ca6a0-8d27-4326-8d91-05a539862dee.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_ddc9db3b-8ca0-4d24-be3c-ef946e8be27f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_a2617233-b527-43a8-948d-d9adcf6395e0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_55c9b483-9b03-4e00-83be-5cc4d1fbd6c3.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_ef4213d7-9391-4916-986f-470facfdf46b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_83b3e3ce-acb0-4e2b-9190-831607d4ac50.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Kuga Plug-In Hybrid</model>
-    <year>2023</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>289900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>57140</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Svart</exterior_color>
-    <vin>WF0FXXWPMHPD72214</vin>
-  </listing>
-  <listing>
     <vehicle_id>1219603</vehicle_id>
     <title>2023 Ford Kuga Kuga Plug-In Hybrid</title>
     <description>2023 Ford Kuga 2.5 Duratec Plug-in Hybrid 225HK ST-Line står nå leveringsklar i våre lokaler på Lier. Dette er en romslig og svært drivstoffgjerrig familie-SUV som lar deg kjøre opptil 65 km (WLTP) rent elektrisk i hverdagen, kombinert med fleksibiliteten til en sterk bensinmotor på langtur. Bilen fremstår meget pen i Agate Black Metallic med ST-Line stilpakke og sportsfjæring, og er topputstyrt med blant annet elektrisk innfellbart tilhengerfeste, Bang &amp; Olufsen lydanlegg med 10 høyttalere, Førerassistentpakke, Teknologipakke, Vinterpakke og full app-styring via FordPass. En komplett og velut</description>
@@ -4079,6 +3999,46 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Svart</exterior_color>
     <vin>WF0FXXWPMHPD73321</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1219668</vehicle_id>
+    <title>2023 Ford Kuga Kuga Plug-In Hybrid</title>
+    <description>2023 Ford Kuga 2.5 Duratec Plug-in Hybrid 225HK ST-Line står nå leveringsklar i våre lokaler på Lier. Dette er en romslig og svært drivstoffgjerrig familie-SUV som lar deg kjøre opptil 65 km (WLTP) rent elektrisk i hverdagen, kombinert med fleksibiliteten til en sterk bensinmotor på langtur. Bilen fremstår meget pen i Agate Black Metallic med ST-Line stilpakke og sportsfjæring, og er topputstyrt med blant annet elektrisk innfellbart tilhengerfeste, Bang &amp; Olufsen lydanlegg med 10 høyttalere, Førerassistentpakke, Teknologipakke, Vinterpakke og full app-styring via FordPass. En komplett og velut</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219668/1099/ford-kuga-kuga-plug-in-hybrid</url>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_5b305ab5-0332-4fb4-ad31-5af2488866e3.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219668_4b093b34-0745-4711-9c49-42cb503c8661.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_5b305ab5-0332-4fb4-ad31-5af2488866e3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_b2593774-f988-4c1a-a126-b3925214f03d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_6c0ca6a0-8d27-4326-8d91-05a539862dee.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_ddc9db3b-8ca0-4d24-be3c-ef946e8be27f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_a2617233-b527-43a8-948d-d9adcf6395e0.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_55c9b483-9b03-4e00-83be-5cc4d1fbd6c3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_ef4213d7-9391-4916-986f-470facfdf46b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219668_83b3e3ce-acb0-4e2b-9190-831607d4ac50.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Kuga Plug-In Hybrid</model>
+    <year>2023</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Industrigaten 1</component>
+      <component name="city">Drammen</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">3400</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lierstranda</dealer_name>
+    <price>289900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>57140</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Svart</exterior_color>
+    <vin>WF0FXXWPMHPD72214</vin>
   </listing>
   <listing>
     <vehicle_id>1219785</vehicle_id>
@@ -4485,16 +4445,16 @@
     <title>2023 Ford Transit Custom 2.0 EcoBlue</title>
     <description>Ford Transit L2 Automat 2023 står leveringsklar i våre lokaler på Alnabru. Meget flott og praktisk varebil med automatgir, god lastekapasitet og høy komfort. Ford Transit er en svært populær arbeidsbil som kombinerer gode kjøreegenskaper med praktiske løsninger og god plass i varerommet. Med lang L2-utgave, automatgir, hengerfeste og ryggekamera er dette en bil som passer perfekt til både arbeid og transport. En komfortabel og allsidig varebil som er klar for nye oppdrag! Nybilgaranti til: 20.11.2028 / 200000 km Neste frist for EU-kontroll: 20.11.2027</description>
     <url>https://www.rohneselmer.no/biler/lager/1219303/1099/ford-transit-custom-2-0-ecoblue</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_5b793a05-825f-4dde-863b-3f1d81c30e85.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219303_b14dc292-417b-4839-975c-81429fbfd3c6.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_5b793a05-825f-4dde-863b-3f1d81c30e85.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_36fbb81e-07b3-4bc0-b37c-6491acd48723.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_a3c7d687-6a10-471e-93b6-92e41e4a219f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_5f06ff44-1ca5-4752-b83b-8da43442b2ea.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_e7ac0eb5-bb8d-48be-b39a-38cfc3762e97.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_ad37ece7-643c-4de0-b826-061bd91d4e34.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_a641a597-0cf3-4cfd-9daa-91c260332f86.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_3f179ef1-8a31-44b0-9bc4-019a59eb442d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_c22384c2-2ba3-4a61-ae2d-280e63152077.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219303_23ac574a-68ab-478e-885e-4540d3a07a2b.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_c22384c2-2ba3-4a61-ae2d-280e63152077.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_8f3ce00b-a249-475c-8669-73ac0dc1a0c2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_254ea7c7-31d9-4258-88dd-4c99cef68ba0.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_3926e9f1-f463-487e-a511-a5bd0f751e22.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_78397f10-abb6-4f79-90a8-a18a48292199.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_c06084e4-ebb4-4820-8e2e-ba3b45234d08.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_af761d37-c93f-49a2-8261-36b7c1d8483c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219303_79fde3da-178e-4c27-8e25-ea67dd04b7cb.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Transit Custom 2.0 EcoBlue</model>
     <year>2023</year>
@@ -4561,46 +4521,6 @@
     <vin>WF0SXXWPGSRB68701</vin>
   </listing>
   <listing>
-    <vehicle_id>1219893</vehicle_id>
-    <title>2023 Ford Kuga Kuga Plug-In Hybrid</title>
-    <description>2023 Ford Kuga 2.5 Duratec Plug-in Hybrid 225HK ST-Line står nå leveringsklar i våre lokaler på Lier . Dette er en sportslig og romslig familie-SUV med ladbar hybridteknologi som gir inntil 65 km elektrisk rekkevidde (WLTP) for daglig kjøring, kombinert med fleksibiliteten til en sterk bensinmotor på langtur. Bilen fremstår meget pen i Chrome Blue Metallic med ST-Line stilpakke, sportsfjæring og 19" ST-Line aluminiumsfelger i Ebony Black, og er svært godt utstyrt med blant annet avtagbart tilhengerfeste, Bang &amp; Olufsen lydanlegg med 10 høyttalere, Førerassistentpakke, Teknologipakke, oppvarmet</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219893/1099/ford-kuga-kuga-plug-in-hybrid</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_702188a0-d3cd-4eed-bd9a-548d20362f12.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219893_e3917e82-88cc-4baa-95a6-e7182f1833e8.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_702188a0-d3cd-4eed-bd9a-548d20362f12.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_0b4f6af9-7439-4ee3-ae76-e83a5c990492.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_79b3015e-e82c-49af-bd4f-6d97af9d990d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_fa8bdcee-c00b-4488-8da3-48086db88ca2.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_b3e93c54-57e0-4803-825b-ad3223ca0b12.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_eab107b0-5cad-44f4-af87-4f8fbe8a9b31.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_15923377-5ae5-40d0-997f-b18c83f8cdef.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_10d2f3f5-971b-4732-85fb-d56bf5e55a23.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Kuga Plug-In Hybrid</model>
-    <year>2023</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>299900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>66190</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Blå</exterior_color>
-    <vin>WF0FXXWPMHNA82247</vin>
-  </listing>
-  <listing>
     <vehicle_id>1219896</vehicle_id>
     <title>2016 Volvo XC70 D4 AWD</title>
     <description>Praktisk og velutstyrt herregårdsvogn XC70 er på plass i våre lokaler! Her får du en bil med god bakkeklaring og mye ekstrautstyr! Denne står leveringsklar hos oss, RøhneSelmer bruktbil Lier!</description>
@@ -4639,6 +4559,46 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Blå</exterior_color>
     <vin>YV1BZ81C6G1254952</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1219893</vehicle_id>
+    <title>2023 Ford Kuga Kuga Plug-In Hybrid</title>
+    <description>2023 Ford Kuga 2.5 Duratec Plug-in Hybrid 225HK ST-Line står nå leveringsklar i våre lokaler på Lier . Dette er en sportslig og romslig familie-SUV med ladbar hybridteknologi som gir inntil 65 km elektrisk rekkevidde (WLTP) for daglig kjøring, kombinert med fleksibiliteten til en sterk bensinmotor på langtur. Bilen fremstår meget pen i Chrome Blue Metallic med ST-Line stilpakke, sportsfjæring og 19" ST-Line aluminiumsfelger i Ebony Black, og er svært godt utstyrt med blant annet avtagbart tilhengerfeste, Bang &amp; Olufsen lydanlegg med 10 høyttalere, Førerassistentpakke, Teknologipakke, oppvarmet</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219893/1099/ford-kuga-kuga-plug-in-hybrid</url>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_702188a0-d3cd-4eed-bd9a-548d20362f12.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219893_e3917e82-88cc-4baa-95a6-e7182f1833e8.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_702188a0-d3cd-4eed-bd9a-548d20362f12.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_0b4f6af9-7439-4ee3-ae76-e83a5c990492.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_79b3015e-e82c-49af-bd4f-6d97af9d990d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_fa8bdcee-c00b-4488-8da3-48086db88ca2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_b3e93c54-57e0-4803-825b-ad3223ca0b12.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_eab107b0-5cad-44f4-af87-4f8fbe8a9b31.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_15923377-5ae5-40d0-997f-b18c83f8cdef.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219893_10d2f3f5-971b-4732-85fb-d56bf5e55a23.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Kuga Plug-In Hybrid</model>
+    <year>2023</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Industrigaten 1</component>
+      <component name="city">Drammen</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">3400</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lierstranda</dealer_name>
+    <price>299900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>66190</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Blå</exterior_color>
+    <vin>WF0FXXWPMHNA82247</vin>
   </listing>
   <listing>
     <vehicle_id>1219962</vehicle_id>
@@ -5325,16 +5285,16 @@
     <title>2025 Ford Transit Connect 2.0 EcoBlue AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1216916/1099/ford-transit-connect-2-0-ecoblue-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_c10a95d3-bd21-4e6a-9e17-8c700567bfc1.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1216916_9a8c77ab-7557-4a98-b6b2-44f11f7770b7.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_c10a95d3-bd21-4e6a-9e17-8c700567bfc1.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_e81cb820-12dd-47b3-bc7f-fef120d3ed5e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_898a9ce7-4c59-4690-ad84-4354f3864ec4.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_d3716baf-24fe-45d9-9c6a-c1af7ae9b016.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_bcf70531-ef98-4a13-a6f4-c8f120811903.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_da761383-2318-4661-abbc-7e38d783c3a3.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_211674ce-9f4b-490d-b370-7382a92abb3d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_32ad11b5-abbd-4b71-aac9-4d6c3140d0a8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_8fc1774a-6705-403f-b6a2-851c325077c2.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1216916_f35e6723-fb9b-4242-bff5-96f34c1d0ff9.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_8fc1774a-6705-403f-b6a2-851c325077c2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_cff7d854-170d-449d-9756-f3136a9356f6.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_c98d4c98-09fc-43a2-94ff-9cd42306c6f2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_a7643621-8943-4c9b-8b7e-aae7bd708352.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_af295170-ac20-4883-98b5-4875e5f88346.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_c66b7901-8437-45cf-932c-e17eac46dabe.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_9da5b946-0ae7-48df-b97e-1b5e10863c4e.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216916_8164d816-6c9b-483b-a5f3-df2221c362af.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Transit Connect 2.0 EcoBlue AWD</model>
     <year>2025</year>
@@ -5399,46 +5359,6 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Blå</exterior_color>
     <vin>WF0TK4SX9MME03689</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1218899</vehicle_id>
-    <title>2025 Renault 4 E-Tech 52 kWh</title>
-    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
-    <url>https://www.rohneselmer.no/biler/lager/1218899/1099/renault-4-e-tech-52-kwh</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_2cd74478-da0f-4ec3-9698-f8b313149051.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218899_318dd6e7-f20c-4c10-95e7-a87817622719.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_2cd74478-da0f-4ec3-9698-f8b313149051.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_e6340e08-0574-4ca5-8861-712f21acf63c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_453a4562-9ebb-43e4-9199-2eb0e88aef39.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_da099b89-229e-448b-83ea-8b96e72992c4.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_7f828fef-1744-42a8-b289-7de00aa10dcd.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_6f71164a-f0a8-4e70-8986-a0f37d776635.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_3edae71c-8cc5-44cc-bc90-179d5c3f0a7b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218899_0ad20e23-01f4-4c9d-a683-5ab8b2707a51.jpg?s=1024</url></image>
-    <make>Renault</make>
-    <model>4 E-Tech 52 kWh</model>
-    <year>2025</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>339900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>13220</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Blå</exterior_color>
-    <vin>VYSP01H0075153709</vin>
   </listing>
   <listing>
     <vehicle_id>1218832</vehicle_id>
@@ -5805,16 +5725,16 @@
     <title>2022 Ford Mustang Mach-E Mustang Mach-E Long Range</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218276/1099/ford-mustang-mach-e-mustang-mach-e-long-range</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_31910f5f-de0f-4ef1-bb82-b36c8a10b231.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218276_7ddce159-bb4b-47f3-a228-a2b5c38e9df4.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_31910f5f-de0f-4ef1-bb82-b36c8a10b231.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_7e182b59-87ee-484a-838a-a5fedbe584e6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_7474cb58-dfea-418f-927b-34311b7389f8.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_e7dcf576-e05e-4f9f-8fee-f37ba7f955ae.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_d6d3cb10-a960-49c3-83bc-ac7aa71b4979.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_592b526d-c9b1-460b-8cd5-3d582fd3f74f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_23b3a3c8-9329-4ea6-8f55-97d79b550751.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_3fba2cb7-b884-4878-a884-09d4d49366fc.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_2cb0ef62-29c9-4a75-8ee2-737495ef3042.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218276_666996e2-7982-4cda-8640-3b422c3b173f.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_2cb0ef62-29c9-4a75-8ee2-737495ef3042.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_39ab9845-0fa4-4103-b76f-5cb73b0f06f3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_8f10c123-e705-451c-88d5-8e78b235ff45.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_bd888a84-c719-4e45-8bc5-70cd08482433.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_eab68958-11e0-46ee-b193-571bcf8d5dda.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_e2d717cb-90c9-4da6-82a8-99a6a395b0b2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_74222500-c65b-447b-814f-d660e3a4006c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218276_4a6f4b7f-c7f6-4839-8734-2a566bb4a082.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range</model>
     <year>2022</year>
@@ -6161,6 +6081,46 @@
     <vin>VYSP0100375324254</vin>
   </listing>
   <listing>
+    <vehicle_id>1219217</vehicle_id>
+    <title>2024 Nissan Ariya Ariya 87 e-4ORCE</title>
+    <description>Nissan Ariya Ariya 87 e-4ORCE</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219217/1099/nissan-ariya-ariya-87-e-4orce</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_bfe4add3-ade8-40c6-b1db-d14293f1bed3.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219217_b3ba1b32-8339-4cc6-9cae-8dadc800b758.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_bfe4add3-ade8-40c6-b1db-d14293f1bed3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_753f698e-5af4-443c-92b2-b45004cdf33d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_e9d31405-50a3-45ac-b3f9-433a7a73a589.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_8e39ca30-4544-4e41-8220-8edec1f192fa.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_a503dcfb-9746-4e76-b4e5-eef7c1967bd7.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_80573e64-ee26-4f19-a19b-4e269c25d964.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_f84b804c-1419-400a-8900-5d0e7d1b9413.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_50acc80d-e8b4-42d6-8ab2-86d29df878c0.jpg?s=1024</url></image>
+    <make>Nissan</make>
+    <model>Ariya 87 e-4ORCE</model>
+    <year>2024</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Oslo</dealer_name>
+    <price>369900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>58730</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Svart</exterior_color>
+    <vin>JN1TDNFE0U0451301</vin>
+  </listing>
+  <listing>
     <vehicle_id>1220200</vehicle_id>
     <title>2026 Ford Puma Puma Gen-E</title>
     <description>Denne Ford Puma Gen-E Premium står leveringsklar i våre lokaler på Alnabru! Her får du en flott og moderne helelektrisk SUV med et sporty design, god komfort og smarte løsninger. Bilen er en demobil med Premium-utstyrsnivå, og byr blant annet på 360-graders kamera, elektrisk bakluke, LED-lys og Apple CarPlay. En praktisk og lettkjørt bil som passer like godt til bykjøring som til lengre turer. Denne må sees! Nybilgaranti til: 29.09.2031 / 100 000 km Batterigaranti til: 29.09.2034 / 160 000 km Neste frist for EU-kontroll: 29.09.2030</description>
@@ -6285,16 +6245,16 @@
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218734/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_3cd4bb48-26c7-4e5a-bddb-ae3182cad940.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218734_77f60d2c-bf2f-4876-b75d-4c42e0461682.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_3cd4bb48-26c7-4e5a-bddb-ae3182cad940.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_b8665ee7-0151-423c-9eed-19f5e4b3b3d9.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_7ff8c453-4144-49f7-8b81-1043fca9b34f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_1b2b742d-925f-4efc-bb3e-38634743ca54.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_bd6ceab9-852d-4cde-850b-c3b3162cc51b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_58edbcc3-b9bf-41f5-87df-84583d6e1ad1.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_82ca8e8f-db45-4a45-8448-e7013eca7a66.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_944ce702-c3f5-410b-a0a9-c6a42df5d961.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_c90c9302-fc1e-4531-afd9-93124e910229.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218734_00639d9e-855c-4d82-9b13-f74260dc757e.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_c90c9302-fc1e-4531-afd9-93124e910229.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_d910105b-7864-4f41-82df-6a143bf5743f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_bcd32105-9b47-46d0-acf5-8897bbd12f27.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_e826fa49-097e-42ad-aa80-c0b3e49a8716.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_9fe0ea11-1894-4019-ac27-79a4c652d6eb.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_e1e4f4f6-5c38-4b34-a810-0dba17bbb389.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_5fa668e5-85d4-4cb7-a044-19f4af7927a3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218734_095af621-c336-4d10-89e5-11e3867c0de6.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
@@ -6319,86 +6279,6 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Grå</exterior_color>
     <vin>WF0TK3SU8PMA05734</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1219217</vehicle_id>
-    <title>2024 Nissan Ariya Ariya 87 e-4ORCE</title>
-    <description>Nissan Ariya Ariya 87 e-4ORCE</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219217/1099/nissan-ariya-ariya-87-e-4orce</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_79830105-c7f2-4922-8a77-ff1d07e1ca64.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219217_e4a0332e-06a8-4fdd-bc3d-0cf51ff96526.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_79830105-c7f2-4922-8a77-ff1d07e1ca64.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_1b64dce8-3f44-4031-9e50-e6107fccdd0b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_842565d2-d34b-4ee4-b158-7722f83b25c0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_10630d8a-d43b-4ce1-b9a2-42907045ba7a.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_b6a57a16-ad1d-4fb0-bc39-4176f9253f4d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_7ee1f836-1af9-4c64-be2e-24d6f344d22c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_eb2ddd96-9f4c-4136-8d6f-c7c3ecd80025.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219217_2d48a344-335f-4a1e-b0ec-78b2acd64168.jpg?s=1024</url></image>
-    <make>Nissan</make>
-    <model>Ariya 87 e-4ORCE</model>
-    <year>2024</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>378900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>58730</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Svart</exterior_color>
-    <vin>JN1TDNFE0U0451301</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1219607</vehicle_id>
-    <title>2022 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
-    <description>Ford Mustang Mach-E Long Range AWD 2022 Elektrisk kjøreglede med firehjulstrekk! ⚡🚗 Er du på jakt etter en romslig, moderne og sporty elbil? Da bør du se nærmere på denne Ford Mustang Mach-E Long Range AWD 2022-modellen . Her får du ikonisk Mustang-design kombinert med elektrisk rekkevidde, høy komfort og suverene kjøreegenskaper året rundt. rest nybil garanti til 30-juni-2027 eller 100 000km * Høy voltspenning batteri til 30-juni-2030 eller 160 000 * * Det som inntreffer først</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219607/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_1b79c83c-450f-4613-a6e1-7f115504f0c2.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1101/stockvehicles/1219607_88d1f3de-e1e4-4de1-a303-41187ca7ad1f.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_1b79c83c-450f-4613-a6e1-7f115504f0c2.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_4e95b694-ed41-4aca-ade9-9de4a8bc5a1a.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_ade578b6-a3ee-4fdd-b633-49d262c46af7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_83290464-2a65-4bcd-8899-683814895c00.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_126aa676-d9aa-49af-a50b-07b52f22a127.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_3c03d4d8-53f1-4a7c-98ec-d44f0cd3ec4f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_0fa7ae0f-c9f9-4a19-adaf-1dd2899c2394.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_d076e27c-7577-4dd8-abe8-0741681aeef7.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
-    <year>2022</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Hurdalsgaten 23</component>
-      <component name="city">Lillestrøm</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">2003</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lillestrøm</dealer_name>
-    <price>379000</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>37400</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Svart</exterior_color>
-    <vin>WF0TK3SU9NMA17341</vin>
   </listing>
   <listing>
     <vehicle_id>1218479</vehicle_id>
@@ -6439,6 +6319,46 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Svart</exterior_color>
     <vin>WF0TK3SU8PMA21030</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1219607</vehicle_id>
+    <title>2022 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
+    <description>Ford Mustang Mach-E Long Range AWD 2022 Elektrisk kjøreglede med firehjulstrekk! ⚡🚗 Er du på jakt etter en romslig, moderne og sporty elbil? Da bør du se nærmere på denne Ford Mustang Mach-E Long Range AWD 2022-modellen . Her får du ikonisk Mustang-design kombinert med elektrisk rekkevidde, høy komfort og suverene kjøreegenskaper året rundt. rest nybil garanti til 30-juni-2027 eller 100 000km * Høy voltspenning batteri til 30-juni-2030 eller 160 000 * * Det som inntreffer først</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219607/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_1b79c83c-450f-4613-a6e1-7f115504f0c2.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1101/stockvehicles/1219607_88d1f3de-e1e4-4de1-a303-41187ca7ad1f.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_1b79c83c-450f-4613-a6e1-7f115504f0c2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_4e95b694-ed41-4aca-ade9-9de4a8bc5a1a.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_ade578b6-a3ee-4fdd-b633-49d262c46af7.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_83290464-2a65-4bcd-8899-683814895c00.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_126aa676-d9aa-49af-a50b-07b52f22a127.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_3c03d4d8-53f1-4a7c-98ec-d44f0cd3ec4f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_0fa7ae0f-c9f9-4a19-adaf-1dd2899c2394.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219607_d076e27c-7577-4dd8-abe8-0741681aeef7.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
+    <year>2022</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Hurdalsgaten 23</component>
+      <component name="city">Lillestrøm</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">2003</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lillestrøm</dealer_name>
+    <price>379000</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>37400</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Svart</exterior_color>
+    <vin>WF0TK3SU9NMA17341</vin>
   </listing>
   <listing>
     <vehicle_id>1218397</vehicle_id>
@@ -6605,16 +6525,16 @@
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218091/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_705fb949-bf2a-4063-a738-d806bb4817c0.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218091_7b3331aa-d10f-4633-b58d-a8ee6fc659b8.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_705fb949-bf2a-4063-a738-d806bb4817c0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_1f607b9f-5e54-4bb8-8adc-158ae3e78e44.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_e4b41e47-3fc2-4a3f-9d37-b1fa81ad831c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_0cdf7b54-f64b-4165-8323-a9539cd42a03.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_a35b1fce-2e2f-41a3-8d58-12e5469d5553.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_43ffbc70-3221-432b-bed8-106deda89c25.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_36301127-04ec-44d4-b5dd-8f1aefcef13f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_6c964429-8919-41aa-8185-4a2a7ea749ad.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_e4cbda55-03e0-4a6e-91c9-965345f08b01.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218091_81b3b831-7188-421f-94fa-170fa1515182.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_e4cbda55-03e0-4a6e-91c9-965345f08b01.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_caae58f2-e3d4-4507-a1d9-a759ca067f39.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_da0db0f9-6802-4178-85e3-c70cd633d230.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_85e320e4-ca19-4a8e-9c25-16562799ed1c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_e5814f4e-72f6-4d6f-af8e-32f2e0bdb549.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_b634c083-c2cb-4a9f-bcad-cd39fa14e391.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_93120c94-9aac-42de-b218-bf8ab0c3a4f5.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218091_fc0271bd-3a1c-45c3-8d33-19b5e5a2846a.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
@@ -6765,16 +6685,16 @@
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218556/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_83f939b2-17dc-4fda-93ad-48798d9d12fd.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218556_16729c13-6b3a-4397-8cfe-88bcb783950e.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_83f939b2-17dc-4fda-93ad-48798d9d12fd.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_f4f5a585-02c7-45f9-8d22-1bb7d8df9c26.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_3c7642b8-042f-4cba-8a01-cdd7aca125c0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_7af8f1ac-75df-4d49-ac77-c2ac9a64f347.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_fb465c9d-96c3-49ac-aa81-5c0f9a811c97.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_98b01610-8a8a-46f1-9749-f7f36331dba9.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_e8aed4fd-a48f-4b88-8b0b-6d8c76f3ee3a.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_f9dfae07-dea9-41e1-aa0c-4faedcb049ca.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_781ba8e4-d291-404b-abe5-db2d0020594b.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218556_c55d7627-3932-4e0f-b87b-d4b2fa68621e.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_781ba8e4-d291-404b-abe5-db2d0020594b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_751daba8-1483-4b96-83c0-f87f0db51938.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_38981eaa-f217-486c-aa3a-d41b5029cdc3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_31c2379b-b2ca-472e-ac01-c8f490b62166.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_6222152b-a137-43b1-93d2-d50035e4e187.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_7f378c65-53c2-452b-982d-89ccf7582c3f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_889831ef-2ce3-4ded-92de-636da40f51a8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218556_b6bff9e4-d7b1-487b-8e75-c5bdc9b08a08.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
@@ -6845,16 +6765,16 @@
     <title>2022 Ford Mustang Mach-E Mustang Mach-E GT</title>
     <description>RøhneSelmer Lillestrøm</description>
     <url>https://www.rohneselmer.no/biler/lager/1217712/1099/ford-mustang-mach-e-mustang-mach-e-gt</url>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_65dc2fd8-8aff-4334-85ab-288902d01300.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1101/stockvehicles/1217712_e9b35c28-4ecc-4828-bae1-c6ade4c8535e.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_65dc2fd8-8aff-4334-85ab-288902d01300.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_ece441ed-8c7d-4a5a-aed1-bd6b79a682ee.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_0f62ae17-8811-4627-9c54-d81a1beb4543.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_0dcd77eb-fdbd-4c49-b5e7-3c5b7c7bf4e8.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_7f59f206-d364-4eb9-87ab-1fb84972fe90.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_a270180c-eceb-43f4-95fb-238741a1259c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_919ecb78-5a39-45bb-b12b-52b41b8872d6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217712_945ee61c-f5a0-4dca-a35c-d93f75e8afb6.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1217815_c1d25b4d-6075-421d-9c1c-516c20d6a0f7.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1216180_72047c1e-43b8-48f9-8a52-09c576d6161e.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1217815_c1d25b4d-6075-421d-9c1c-516c20d6a0f7.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218023_5cdcc44f-0981-4942-8869-e10a7bd7052d.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218027_304917b0-fe0a-4b94-b566-8c7a5620a530.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217035_0f66a24d-ab98-4097-a6dc-1ef3eda9aa53.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/promotions/2_267_main.jpg?s=800</url></image>
+    <image><url>https://live.dealer-asset.co/images/no7/promotions/2_417_main.jpg?s=800</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/promotions/2_276_main.jpg?s=800</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/promotions/2_272_main.jpg?s=800</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E GT</model>
     <year>2022</year>
@@ -7405,16 +7325,16 @@
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218555/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_06cce597-fd2c-41d1-b62d-5aea3ba678eb.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218555_ce586d73-3fea-4902-be55-32f9f0bf1591.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_06cce597-fd2c-41d1-b62d-5aea3ba678eb.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_8c4f69e4-60aa-4ccb-bae5-b8fa13bad41e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_6b99d52f-7b60-4eaa-8ab7-d8f42bd71faa.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_7e7360ca-1b19-460e-93e3-199b394aac9e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_a559c08d-233a-4bb2-975b-67562b84d55b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_2675c60d-f960-46ce-a744-85859499ae33.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_820ffc46-6be0-4b64-b3a9-7b2529f1359c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_541e2eb4-5a2a-4855-bc76-2e0fda206d1b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_b9e027b6-c8a0-47be-85ee-c821471cd20f.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218555_7a89707b-dca2-4dd4-ab51-93eb84663987.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_b9e027b6-c8a0-47be-85ee-c821471cd20f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_7e5321c6-5f8f-4bc3-b285-1499a5e3544b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_b9b7e30d-a975-4ec3-96cf-4190f32d98bc.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_c3a7cb02-0cc3-4890-b2aa-7e7ceef5b312.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_2c46b54b-7ca4-4f1d-8bfa-dde67e365ad2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_7e747fd9-11fd-4de9-afe2-f92750368aaa.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_b69f9136-f9e2-4ae2-9dfe-0e2720ea6a4d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218555_c735b330-767a-4ee4-a3c2-a0c219feb6c4.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
@@ -7445,16 +7365,16 @@
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218234/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_af0c477e-3deb-4716-8676-a9db7f5b97d5.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218234_d5c01e1b-9331-4745-a189-3ad8e6f3af3f.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_af0c477e-3deb-4716-8676-a9db7f5b97d5.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_49c2f455-26c0-4cc4-83e0-d2cf257bdee4.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_5e3f9e60-85a5-441a-b534-f180b005ee41.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_1649bd58-b463-4b9c-bfa0-62525c09755a.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_8a406e92-e4f4-433b-8cd4-a51de0a2bbb6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_68d2df5c-24b2-4d0d-9224-195bee239d73.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_1b820ebb-89d6-48d0-a617-3458dde48aaa.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_2bdd3341-c034-4a29-bedb-411e6fb36c61.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_84cbfd7b-eb06-4085-a4b3-5f9bde1be76a.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218234_384cc263-b483-41f8-b827-322ed740aaa8.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_84cbfd7b-eb06-4085-a4b3-5f9bde1be76a.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_e9d83fe5-dd0b-4d45-8737-d3f7fdbf5bb1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_e00fd68a-9e63-44ec-b25c-35abd3ad1741.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_5637d3c9-6f33-4fe1-b1f7-c1ff66d2d7b7.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_d75f763c-5b01-4834-b47e-8de51722e648.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_c8e51535-f5f5-447f-a79b-7e830c140518.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_26374f79-b7c7-4d34-85cb-8cd30ac88c14.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218234_19c58a73-70d1-4b33-9e46-42e56c362dcd.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
@@ -7521,6 +7441,46 @@
     <vin>WF0RXXTAXBRY79910</vin>
   </listing>
   <listing>
+    <vehicle_id>1219262</vehicle_id>
+    <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
+    <description>Ford Mustang Mach-E Long Range AWD 2023 Opplev den perfekte kombinasjonen av ikonisk Mustang-DNA og fremtidens elektriske mobilitet. Ford Mustang Mach-E Long Range AWD leverer imponerende rekkevidde, lynrask respons og firehjulstrekk som gir både trygghet og kjøreglede under alle forhold. Den stilrene designen, den romslige kupeen og den moderne teknologien gjør hver kjøretur til en opplevelse. Dette er bilen for deg som ønsker sportslige prestasjoner, premium komfort og elektrisk frihet – pakket inn i et design som vekker oppsikt. En svært attraktiv elbil med kraft, karakter og kjøreglede i s</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219262/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_28a316a1-5d26-4fce-80cc-c29f24730d09.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1101/stockvehicles/1219262_8dadde6d-126f-4d98-bfbd-97bf16ee5a21.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_28a316a1-5d26-4fce-80cc-c29f24730d09.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_01d24986-fc85-4156-aed1-dc3484dcb45b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_0f96a85b-2f79-4a15-8e7c-7af789279e6c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_396f4099-389a-4be1-bf99-42cb0343b4d7.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_7cd39df3-6542-488a-b5e5-0e852c86257b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_7549f84d-55ff-45d5-8a1b-d6423413b832.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_9b258e02-cdea-40de-acf0-44fe46c2c595.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_63f9390b-f3da-4b58-8efd-c3b8c467d84f.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
+    <year>2023</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Hurdalsgaten 23</component>
+      <component name="city">Lillestrøm</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">2003</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lillestrøm</dealer_name>
+    <price>409000</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>44900</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Hvit</exterior_color>
+    <vin>WF0TK3SU9PMA16239</vin>
+  </listing>
+  <listing>
     <vehicle_id>1219215</vehicle_id>
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Ford Mustang Mach-E LR AWD fra 2023 Her har du sjansen til å eie en rå Ford Mustang Mach-E Long Range AWD en helelektrisk SUV som kombinerer banebrytende teknologi, muskelbil-DNA og førsteklasses komfort i en pakke. Bilen er foliert i matt svart, som ikke bare gir den et unikt og tøft utseende, men også beskyttende for original lakken. Med 371 hk under panseret og en rekkevidde på opptil 540 km, får du både ytelse og lang rekkevidde perfekt for hverdagskjøring så vel som lengre turer. Bilen er blant annet utstyrt med:</description>
@@ -7561,44 +7521,44 @@
     <vin>WF0TK3SU1PMA23010</vin>
   </listing>
   <listing>
-    <vehicle_id>1219262</vehicle_id>
+    <vehicle_id>1219302</vehicle_id>
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
-    <description>Ford Mustang Mach-E Long Range AWD 2023 Opplev den perfekte kombinasjonen av ikonisk Mustang-DNA og fremtidens elektriske mobilitet. Ford Mustang Mach-E Long Range AWD leverer imponerende rekkevidde, lynrask respons og firehjulstrekk som gir både trygghet og kjøreglede under alle forhold. Den stilrene designen, den romslige kupeen og den moderne teknologien gjør hver kjøretur til en opplevelse. Dette er bilen for deg som ønsker sportslige prestasjoner, premium komfort og elektrisk frihet – pakket inn i et design som vekker oppsikt. En svært attraktiv elbil med kraft, karakter og kjøreglede i s</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219262/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_28a316a1-5d26-4fce-80cc-c29f24730d09.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1101/stockvehicles/1219262_8dadde6d-126f-4d98-bfbd-97bf16ee5a21.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_28a316a1-5d26-4fce-80cc-c29f24730d09.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_01d24986-fc85-4156-aed1-dc3484dcb45b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_0f96a85b-2f79-4a15-8e7c-7af789279e6c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_396f4099-389a-4be1-bf99-42cb0343b4d7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_7cd39df3-6542-488a-b5e5-0e852c86257b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_7549f84d-55ff-45d5-8a1b-d6423413b832.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_9b258e02-cdea-40de-acf0-44fe46c2c595.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1219262_63f9390b-f3da-4b58-8efd-c3b8c467d84f.jpg?s=1024</url></image>
+    <description>Ford Mustang Mach-E Long Range AWD 2023 står leveringsklar i våre lokaler på Alnabru. Meget flott og svært velutstyrt helelektrisk SUV med lang rekkevidde, firehjulstrekk, hengerfeste og høy komfort. Mustang Mach-E kombinerer sportslige kjøreegenskaper med moderne teknologi, praktiske løsninger og et stilrent design. Bilen er spekket med utstyr og byr blant annet på Bang &amp; Olufsen premium lydanlegg, 360° kamera og hengerfeste. Her får du en komfortabel og kraftfull elbil som passer perfekt både til hverdagsbruk og lengre kjøreturer. Denne må sees!</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219302/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_64e85486-4414-42f9-be84-46e037058036.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219302_70e75820-e5ad-43c8-bc53-2b07817d232b.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_64e85486-4414-42f9-be84-46e037058036.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_bf834c0f-2adb-4fd5-b030-6a63118c0c08.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_468f988d-c7a7-4b24-81af-160a2f60d9cd.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_363cb0c5-e2fd-4d3f-aebd-ac6c405886db.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_0c389d08-f7d7-4183-be76-5c6508334f5d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_6921c34b-c67b-47fd-a9d4-907c9c84e06d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_6b79c964-42e6-4cdf-9fc7-7c63b8d83ffc.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_13d6233b-3e4c-4c16-9a1a-42434410e40c.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
     <state_of_vehicle>USED</state_of_vehicle>
     <availability>in stock</availability>
     <address format="simple">
-      <component name="addr1">Hurdalsgaten 23</component>
-      <component name="city">Lillestrøm</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">2003</component>
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
       <component name="country">Norway</component>
     </address>
-    <dealer_name>Lillestrøm</dealer_name>
-    <price>409000</price>
+    <dealer_name>Oslo</dealer_name>
+    <price>409900</price>
     <currency>NOK</currency>
     <mileage>
       <unit>KM</unit>
-      <value>44900</value>
+      <value>43400</value>
     </mileage>
     <body_style>Sedan</body_style>
     <transmission>AUTOMATIC</transmission>
     <fuel_type>OTHER</fuel_type>
-    <exterior_color>Hvit</exterior_color>
-    <vin>WF0TK3SU9PMA16239</vin>
+    <exterior_color>Svart</exterior_color>
+    <vin>WF0TK3SU6PMA25125</vin>
   </listing>
   <listing>
     <vehicle_id>1219335</vehicle_id>
@@ -7845,16 +7805,16 @@
     <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
     <description>Ford Mustang Mach-E LR AWD fra 2023 Her har du sjansen til å eie en rå Ford Mustang Mach-E Long Range AWD en helelektrisk SUV som kombinerer banebrytende teknologi, muskelbil-DNA og førsteklasses komfort i en pakke. Bilen er foliert i matt svart, som ikke bare gir den et unikt og tøft utseende, men også beskyttende for original lakken. Med 371 hk under panseret og en rekkevidde på opptil 540 km, får du både ytelse og lang rekkevidde perfekt for hverdagskjøring så vel som lengre turer. Bilen er blant annet utstyrt med:</description>
     <url>https://www.rohneselmer.no/biler/lager/1218275/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_b8296a0b-fc02-4e11-9fd7-50d9aff93904.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218275_0b2b2f9a-14f3-4c6a-be27-a8778e47e34c.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_b8296a0b-fc02-4e11-9fd7-50d9aff93904.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_ebf19063-27d6-4ca2-acff-613ca60aa3d5.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_ebf157ff-015f-4d5d-9119-a8c55767bba9.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_2be0331b-5acb-44ac-a872-b52d685924c8.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_e73cf9b1-fc7d-43bd-98d3-184942e1c041.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_cb15b762-231f-4cb4-924b-82ec73f51c82.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_ebf1958f-42d2-486d-9889-d2eb5805e07b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_05fda32a-311b-4f7f-b75e-40e78a2cab33.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_90794209-f205-401a-b891-4ef337bf8b7a.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218275_f3d6e01c-c961-459d-900e-f31ed9d504a3.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_90794209-f205-401a-b891-4ef337bf8b7a.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_97e5ac13-4a72-4dfb-a3af-f487743670b9.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_39bbd67c-55e4-4115-bf1e-cf96a531493e.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_17a8e005-98db-4b10-9043-0fdaf0b0aa1b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_a3e953a1-d08a-457d-9980-233027e33cda.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_5a34d739-8e83-464f-908c-0b02bc32172c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_c3fa532a-877e-4bc2-97db-f7f34fcdc09f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218275_9a1596e8-d30b-4ab8-87ca-6cfcf506449d.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
     <year>2023</year>
@@ -8039,46 +7999,6 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Grå</exterior_color>
     <vin>W1V44760313892681</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1219302</vehicle_id>
-    <title>2023 Ford Mustang Mach-E Mustang Mach-E Long Range AWD</title>
-    <description>Ford Mustang Mach-E Long Range AWD 2023 står leveringsklar i våre lokaler på Alnabru. Meget flott og svært velutstyrt helelektrisk SUV med lang rekkevidde, firehjulstrekk, hengerfeste og høy komfort. Mustang Mach-E kombinerer sportslige kjøreegenskaper med moderne teknologi, praktiske løsninger og et stilrent design. Bilen er spekket med utstyr og byr blant annet på Bang &amp; Olufsen premium lydanlegg, 360° kamera og hengerfeste. Her får du en komfortabel og kraftfull elbil som passer perfekt både til hverdagsbruk og lengre kjøreturer. Denne må sees!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219302/1099/ford-mustang-mach-e-mustang-mach-e-long-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_1db12848-4bbc-401d-8fc5-000098770a25.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219302_422a43ff-7f79-4c43-a802-fab8143a97e4.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_1db12848-4bbc-401d-8fc5-000098770a25.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_d341a579-870d-4002-9bd4-6c2e0517928e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_19bbf961-d7fe-4782-8d9c-d7fa3e8f0400.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_863d3cc8-e15e-4b2b-b9b5-97bd48cc62f8.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_d80d9b96-cf7d-4cce-ac25-f4f3188e0991.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_9acdca70-ce3e-4da9-bca4-62904595ea50.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_8aaa0f42-a1a0-4069-9aa6-71f92a8b4652.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219302_819b56cb-908d-4c26-8d1b-d6b0ed19f497.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Mustang Mach-E Mustang Mach-E Long Range AWD</model>
-    <year>2023</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>419900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>43400</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Svart</exterior_color>
-    <vin>WF0TK3SU6PMA25125</vin>
   </listing>
   <listing>
     <vehicle_id>1219034</vehicle_id>
@@ -9041,46 +8961,6 @@
     <vin>WF0RPCEF3RRL11154</vin>
   </listing>
   <listing>
-    <vehicle_id>1219710</vehicle_id>
-    <title>2024 Ford Transit Custom 2.0 EcoBlue AWD</title>
-    <description>RøhneSelmer Asker og Bærum Stasjonsveien 20 1396 Asker og Bærum</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219710/1099/ford-transit-custom-2-0-ecoblue-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_7fb75857-af46-4275-9a62-8f8c7d1a141a.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1100/stockvehicles/1219710_2571f693-019b-4260-b439-ea7f683a25b6.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_7fb75857-af46-4275-9a62-8f8c7d1a141a.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_b34657a0-d284-4f8c-90b6-1fdc68414035.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_233503f2-9a5d-40b9-b3a6-e9e7ddba5d6f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_da0aa45c-10e7-438a-822f-00067deaceb3.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_e73c2fd5-7dea-4675-933d-9b1ac78a155b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_5e5449bf-200a-4c41-aa1e-e33393a32d9b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_11603a43-045a-4af2-9772-fcbad436eab0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_056f4728-7164-4573-a4f1-293b9c80f5b3.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Transit Custom 2.0 EcoBlue AWD</model>
-    <year>2024</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Stasjonsveien 20</component>
-      <component name="city">Asker og Bærum</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">1396</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Asker og Bærum</dealer_name>
-    <price>449900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>42990</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>DIESEL</fuel_type>
-    <exterior_color>Grå</exterior_color>
-    <vin>WF0RXXTA3RRB95780</vin>
-  </listing>
-  <listing>
     <vehicle_id>1219035</vehicle_id>
     <title>2020 Mercedes-Benz X-Klasse X 350 d 4MATIC</title>
     <description>RøhneSelmer Asker og Bærum Stasjonsveien 20 1396 Asker og Bærum</description>
@@ -9121,20 +9001,60 @@
     <vin>WDF4702521G037194</vin>
   </listing>
   <listing>
+    <vehicle_id>1219710</vehicle_id>
+    <title>2024 Ford Transit Custom 2.0 EcoBlue AWD</title>
+    <description>RøhneSelmer Asker og Bærum Stasjonsveien 20 1396 Asker og Bærum</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219710/1099/ford-transit-custom-2-0-ecoblue-awd</url>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_7fb75857-af46-4275-9a62-8f8c7d1a141a.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1100/stockvehicles/1219710_2571f693-019b-4260-b439-ea7f683a25b6.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_7fb75857-af46-4275-9a62-8f8c7d1a141a.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_b34657a0-d284-4f8c-90b6-1fdc68414035.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_233503f2-9a5d-40b9-b3a6-e9e7ddba5d6f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_da0aa45c-10e7-438a-822f-00067deaceb3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_e73c2fd5-7dea-4675-933d-9b1ac78a155b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_5e5449bf-200a-4c41-aa1e-e33393a32d9b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_11603a43-045a-4af2-9772-fcbad436eab0.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1219710_056f4728-7164-4573-a4f1-293b9c80f5b3.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Transit Custom 2.0 EcoBlue AWD</model>
+    <year>2024</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Stasjonsveien 20</component>
+      <component name="city">Asker og Bærum</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">1396</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Asker og Bærum</dealer_name>
+    <price>449900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>42990</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>DIESEL</fuel_type>
+    <exterior_color>Grå</exterior_color>
+    <vin>WF0RXXTA3RRB95780</vin>
+  </listing>
+  <listing>
     <vehicle_id>1217284</vehicle_id>
     <title>2025 Ford Explorer EV Explorer EV Extended Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1217284/1099/ford-explorer-ev-explorer-ev-extended-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_93e6b3da-9678-485e-b179-55dcdf1edff0.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1217284_4797f248-b129-4819-8ab7-99fcabedd407.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_93e6b3da-9678-485e-b179-55dcdf1edff0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_763fe4be-0b24-498e-98ec-2c6b8cc83b91.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_36c8df15-bf38-4add-9042-314beaca4e31.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_b8c5cd64-5750-421e-bf25-0cfe5106169f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_b8525830-7cb6-4441-b0fa-06ef51877d1c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_2dc86228-00a1-47b7-86f5-bc80240d694c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_6a3a4630-e458-4a4f-9a06-62243cfe9a0e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_a57fa394-21d9-41ee-96ea-935f5f4553dd.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_69c7193a-6e20-49b3-ba1e-25c7d0f9610c.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1217284_725df8af-ec89-4b7b-8d9b-f14c26600bb4.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_69c7193a-6e20-49b3-ba1e-25c7d0f9610c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_eff72ceb-ce5c-42d7-acf9-43e25c9c238f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_cf43b814-da51-4688-9815-1114f81bbc61.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_76a7c721-fed6-4aa7-aa4c-730026a5ee25.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_9504af52-a96d-4e71-be24-2201fa36296c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_74b057e3-972a-4f57-baf4-7d844ac7f2c1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_67cea0ca-9e82-4370-bf6b-d1e37eabeec2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_184827a0-a8a0-4a4c-9472-d51f261e7027.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Explorer EV Explorer EV Extended Range AWD</model>
     <year>2025</year>
@@ -9445,16 +9365,16 @@
     <title>2025 Ford Explorer EV Explorer EV Extended Range AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1219219/1099/ford-explorer-ev-explorer-ev-extended-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_89734ddd-6fd6-445e-951a-1a8259150b77.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219219_412a19aa-19a4-4c44-8ba2-21ca3efb940a.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_89734ddd-6fd6-445e-951a-1a8259150b77.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_be4a0c75-6cf8-4a45-8571-70372a05160d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_a26eef53-2a6b-4c7e-8033-4837acd258a1.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_26d74a6c-ef3d-46ab-b305-d43c63a4b953.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_2f318807-6182-4f3a-a143-07fb35fb0d6b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_651816e6-1f61-48ce-a62a-76a39a07634b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_fa7e533d-fbb1-4fa2-9009-66ce2bd04935.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_5fb428f2-0f05-4311-851f-3c48292f67af.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_3c2a8c13-ea5c-41e7-9c29-6fdeac8e2cd4.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219219_1146b3a9-fb6b-4225-98a5-5c70089830e5.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_3c2a8c13-ea5c-41e7-9c29-6fdeac8e2cd4.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_91cd6331-9e04-4a80-aa6c-5351cad07fd4.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_96df09b5-6d29-4730-9df3-14f21a4ab238.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_80d0b6a0-b06a-4460-aaa6-6b8a348e0eeb.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_5c46ca4f-5054-4e37-8077-8e2d421d9998.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_3eb7c7fb-3a77-4c19-a0a2-d71c2bb81ee6.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_45e5ffd3-57bc-43d6-8ec1-68ad9a604997.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219219_f01cd4a0-2b6c-408b-bad6-761d93380ecd.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Explorer EV Explorer EV Extended Range AWD</model>
     <year>2025</year>
@@ -9479,6 +9399,46 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Hvit</exterior_color>
     <vin>WF0RPCEF5RRL12855</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1218896</vehicle_id>
+    <title>2025 Ford Explorer EV Explorer EV Extended Range AWD</title>
+    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
+    <url>https://www.rohneselmer.no/biler/lager/1218896/1099/ford-explorer-ev-explorer-ev-extended-range-awd</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_efe47f8b-f271-4669-ae4a-6a70646a2f7f.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218896_eebead91-5451-4908-b6ae-607daba9486d.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_efe47f8b-f271-4669-ae4a-6a70646a2f7f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_961c1521-63f4-4697-9f5d-ef463daf9240.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_62df7dcd-2e24-4275-8fca-d7b7f6e022fc.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_004e3e14-2576-4532-827f-561db9155a64.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_2078009b-3549-4ce3-9ede-b818bdd1700f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_086af43e-3bf9-4d50-a85c-355fa425bb2d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_ac986f87-0efe-412b-98e9-5060060210d5.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_9d51a141-91d7-435e-8939-b78a9a76b0f6.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Explorer EV Explorer EV Extended Range AWD</model>
+    <year>2025</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Oslo</dealer_name>
+    <price>469900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>14220</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Blå</exterior_color>
+    <vin>WF0RPCEF9SSR66675</vin>
   </listing>
   <listing>
     <vehicle_id>1219029</vehicle_id>
@@ -9519,46 +9479,6 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Hvit</exterior_color>
     <vin>WF0RPBEFXTSC83334</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1218896</vehicle_id>
-    <title>2025 Ford Explorer EV Explorer EV Extended Range AWD</title>
-    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
-    <url>https://www.rohneselmer.no/biler/lager/1218896/1099/ford-explorer-ev-explorer-ev-extended-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_a89e1353-7c75-4e42-9aa9-0dde6e3e762b.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218896_32465577-c4df-4921-93e1-886e1b1ad9e4.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_a89e1353-7c75-4e42-9aa9-0dde6e3e762b.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_a6fbde61-f610-4f41-8680-f7aa3e9f3312.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_d576b9f1-a1e0-406e-8c6a-a3b284152f91.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_c905cd14-e4f1-4e40-a915-23f0ebd46d6f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_6678d83b-f7c8-459a-8165-72a8b7dbc972.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_42b4a85f-925a-47bd-ab19-7b3d51c0068e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_8fad7709-da07-4311-9db2-ba9c6bc11f06.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218896_543142a5-105c-45e6-a2e7-f3d30a3d1be7.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Explorer EV Explorer EV Extended Range AWD</model>
-    <year>2025</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>469900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>14220</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Blå</exterior_color>
-    <vin>WF0RPCEF9SSR66675</vin>
   </listing>
   <listing>
     <vehicle_id>1218950</vehicle_id>
@@ -9654,7 +9574,7 @@
     <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1220213_cdf5a560-a686-4bd8-bd92-99e4c5402df5.jpg?s=400</url></image>
     <image><url>https://live.dealer-asset.co/images/no1101/stockvehicles/1217035_0f66a24d-ab98-4097-a6dc-1ef3eda9aa53.jpg?s=400</url></image>
     <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1216917_7e9a9989-e4ed-4783-b314-5c3b7395ed13.jpg?s=400</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_4797f248-b129-4819-8ab7-99fcabedd407.jpg?s=400</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1217284_725df8af-ec89-4b7b-8d9b-f14c26600bb4.jpg?s=400</url></image>
     <make>Volvo</make>
     <model>XC60 Recharge T6 AWD</model>
     <year>2022</year>
@@ -9721,46 +9641,6 @@
     <vin>VF1RCB00675215338</vin>
   </listing>
   <listing>
-    <vehicle_id>1219348</vehicle_id>
-    <title>2025 Ford Transit 2.0 EcoBlue</title>
-    <description>Ford Transit står nå leveringsklar i våre lokaler på Lier. Dette er en utrolig robust, romslig og fornuftig varebil i den praktiske L3-lengden Bilen ble registrert første gang 04.07.2025, men er i følge chassinummer en 2023 modell. Nybilgaranti: Resterende 5 år / 200 000 km fra førstegangsregistrering! Neste frist for EU-kontroll: 04.07.2029 Maksvekt tilhenger med brems: 1 610 kg</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219348/1099/ford-transit-2-0-ecoblue</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_30352390-ed1a-4950-a543-2f6049784843.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219348_e2a29ab2-2492-4ede-9299-e8cdf18b46a8.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_30352390-ed1a-4950-a543-2f6049784843.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_66cc73f1-b698-47bc-a239-e4aa298bbbc7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_509c50f8-2814-45e1-bb88-4847302ced78.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_9a327a61-e48a-4b11-906b-cfab0c4b069a.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_26912279-5f07-4f50-8af4-8de7ebaa7d9c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_6df09017-ccc3-461f-9005-74297ea916d5.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_fb579791-6b47-4cec-b9e1-a35a9b5a26dd.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_06aa7db6-d215-4c71-b0f0-55ad46985c55.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Transit 2.0 EcoBlue</model>
-    <year>2025</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>479900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>11510</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>DIESEL</fuel_type>
-    <exterior_color>Hvit</exterior_color>
-    <vin>WF0EXXTTREPY79943</vin>
-  </listing>
-  <listing>
     <vehicle_id>1219358</vehicle_id>
     <title>2026 Renault Scenic E-Tech 87 kWh</title>
     <description>Renault Scenic E-Tech Techno 87 kWt er en moderne, romslig og komfortabel helelektrisk familiebil med god rekkevidde og en svært behagelig kjøreopplevelse. Bilen kombinerer elegant design med god plass, smarte løsninger og avansert teknologi. Med det store batteriet er Scenic godt egnet både til daglig bruk og lengre turer.</description>
@@ -9799,6 +9679,46 @@
     <fuel_type>OTHER</fuel_type>
     <exterior_color>Grå</exterior_color>
     <vin>VF1RCB00975215334</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1219348</vehicle_id>
+    <title>2025 Ford Transit 2.0 EcoBlue</title>
+    <description>Ford Transit står nå leveringsklar i våre lokaler på Lier. Dette er en utrolig robust, romslig og fornuftig varebil i den praktiske L3-lengden Bilen ble registrert første gang 04.07.2025, men er i følge chassinummer en 2023 modell. Nybilgaranti: Resterende 5 år / 200 000 km fra førstegangsregistrering! Neste frist for EU-kontroll: 04.07.2029 Maksvekt tilhenger med brems: 1 610 kg</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219348/1099/ford-transit-2-0-ecoblue</url>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_30352390-ed1a-4950-a543-2f6049784843.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1219348_e2a29ab2-2492-4ede-9299-e8cdf18b46a8.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_30352390-ed1a-4950-a543-2f6049784843.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_66cc73f1-b698-47bc-a239-e4aa298bbbc7.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_509c50f8-2814-45e1-bb88-4847302ced78.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_9a327a61-e48a-4b11-906b-cfab0c4b069a.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_26912279-5f07-4f50-8af4-8de7ebaa7d9c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_6df09017-ccc3-461f-9005-74297ea916d5.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_fb579791-6b47-4cec-b9e1-a35a9b5a26dd.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1219348_06aa7db6-d215-4c71-b0f0-55ad46985c55.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Transit 2.0 EcoBlue</model>
+    <year>2025</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Industrigaten 1</component>
+      <component name="city">Drammen</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">3400</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lierstranda</dealer_name>
+    <price>479900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>11510</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>DIESEL</fuel_type>
+    <exterior_color>Hvit</exterior_color>
+    <vin>WF0EXXTTREPY79943</vin>
   </listing>
   <listing>
     <vehicle_id>1215814</vehicle_id>
@@ -10801,6 +10721,46 @@
     <vin>WF0RPCEF8TTY13717</vin>
   </listing>
   <listing>
+    <vehicle_id>1219008</vehicle_id>
+    <title>2026 Ford Explorer EV Explorer EV Extended Range AWD</title>
+    <description>Ford Explorer EV Extended Range AWD Premium 2026 står leveringsklar i våre lokaler på Alnabru. Meget flott og fullspekket helelektrisk SUV med firehjulstrekk, lang rekkevidde og høy komfort. Denne Explorer kombinerer sportslig design med moderne teknologi, gode kjøreegenskaper og praktiske løsninger for hele familien. Med Premium-utstyrsnivå, AGR-seter, panoramaglasstak, Bang &amp; Olufsen premium lydanlegg og varmepumpe får du en svært komplett bil. Firehjulstrekk, 360° kamera og hengerfeste gjør bilen både allsidig og praktisk året rundt. Denne må sees!</description>
+    <url>https://www.rohneselmer.no/biler/lager/1219008/1099/ford-explorer-ev-explorer-ev-extended-range-awd</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_8cb426d4-af44-4cb8-99e7-bfe670015abe.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219008_5ef94459-8644-4375-94b2-98acc4cc0922.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_8cb426d4-af44-4cb8-99e7-bfe670015abe.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_1ac53903-4a0b-4e31-a49f-5dc617848f71.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_6e8fea81-01ea-4805-aaf3-5f77c12da984.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_20f14571-cbde-45fc-a6b3-1d940175e303.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_ad54827d-633e-4c47-8334-3ffacb3e7da5.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_b9214644-884c-4578-acc8-25f8e61c71f1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_7bee7830-e0b1-443e-8de6-b2febab5ff2d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_b55b5399-f092-4027-95b7-fc26212bf899.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Explorer EV Explorer EV Extended Range AWD</model>
+    <year>2026</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Oslo</dealer_name>
+    <price>529900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>7000</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Svart</exterior_color>
+    <vin>WF0RPCEF9TTY13659</vin>
+  </listing>
+  <listing>
     <vehicle_id>1218756</vehicle_id>
     <title>2026 Ford Explorer EV Explorer EV Extended Range AWD</title>
     <description>RøhneSelmer Asker og Bærum Stasjonsveien 20 1396 Asker og Bærum</description>
@@ -11001,46 +10961,6 @@
     <vin>WF02K8GYXLGC49396</vin>
   </listing>
   <listing>
-    <vehicle_id>1219008</vehicle_id>
-    <title>2026 Ford Explorer EV Explorer EV Extended Range AWD</title>
-    <description>Ford Explorer EV Extended Range AWD Premium 2026 står leveringsklar i våre lokaler på Alnabru. Meget flott og fullspekket helelektrisk SUV med firehjulstrekk, lang rekkevidde og høy komfort. Denne Explorer kombinerer sportslig design med moderne teknologi, gode kjøreegenskaper og praktiske løsninger for hele familien. Med Premium-utstyrsnivå, AGR-seter, panoramaglasstak, Bang &amp; Olufsen premium lydanlegg og varmepumpe får du en svært komplett bil. Firehjulstrekk, 360° kamera og hengerfeste gjør bilen både allsidig og praktisk året rundt. Denne må sees!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1219008/1099/ford-explorer-ev-explorer-ev-extended-range-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_3f706cd5-eecc-4f67-a0e8-1f8572a1fc1f.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219008_681c8fa9-1ee6-4011-a6d7-bd82c1570b9d.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_3f706cd5-eecc-4f67-a0e8-1f8572a1fc1f.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_1f14cbfa-3de0-4239-a64f-4d5a54de6324.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_67b6bad9-9dd8-4b84-98d9-5c66641ea899.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_6e4d1335-d095-4e74-87b9-0b32644c5d91.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_84ba6929-1905-4789-9ab1-ce831341b462.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_c224c7dc-0a2e-4460-a263-1c243deb21fc.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_1000c34f-4edd-4a29-8532-0fdf9aa1984e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219008_7d2c97c1-3917-4af2-b698-34e352373380.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Explorer EV Explorer EV Extended Range AWD</model>
-    <year>2026</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>539900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>7000</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Svart</exterior_color>
-    <vin>WF0RPCEF9TTY13659</vin>
-  </listing>
-  <listing>
     <vehicle_id>1218972</vehicle_id>
     <title>2025 Ford Transit Custom 2.0 EcoBlue AWD</title>
     <description>Ford Transit Custom 2025 170 HK – Klar for jobb fra første dag! Ford Transit Custom 2025 med kraftig 170 HK dieselmotor er varebilen for deg som ønsker høy komfort, moderne teknologi og driftssikkerhet i hverdagen. Med sitt nye design, smarte løsninger og imponerende lastekapasitet er dette en bil som passer perfekt enten du driver håndverksbedrift, transport eller servicevirksomhet. Resterende nybil garanti 28.03.2030 eller 200.000. den som inntreffer først Gratis service i Mars 2027 eller ved 40.000km, det som inntreffer først.</description>
@@ -11085,16 +11005,16 @@
     <title>2025 Ford Ranger 2.0 EcoBlue e-4WD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218526/1099/ford-ranger-2-0-ecoblue-e-4wd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_1ffe05ab-866d-451f-bbb3-a2c6cff9bc67.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218526_6c4ce4a0-264e-42c9-97c5-65044345d9e6.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_1ffe05ab-866d-451f-bbb3-a2c6cff9bc67.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_23d847c8-2efc-499c-8e1a-181093293bf8.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_2688c191-953f-4bfb-b3a6-0e4db2f11ce2.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_5dd6f0c5-8098-431e-b330-a0b2dbf089c6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_2897fef6-762a-4ffd-b5a3-a286a6dfe067.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_748c80af-c36d-4bec-a892-25ee7e4f5d24.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_eb85321b-b63a-4351-8c14-8cd05654c674.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_010e2ecb-daa6-493d-aa8e-394b33be791c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_c5f16367-a4f6-4695-b104-b611fe30df48.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218526_bd1ba735-d766-4acd-9683-ff6592b5d1dc.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_c5f16367-a4f6-4695-b104-b611fe30df48.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_a6b0496c-7db1-45a9-accd-d256ad6e2c17.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_9ff0ed12-a5cb-4b52-8bdb-c90a2925e656.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_b3a9bd56-245d-4fd3-b338-3a9340c24bae.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_e6a87454-4805-4aaf-ac4f-66c82ee36743.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_ea8bc58b-2cc0-4b60-a77c-6768d94bde59.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_2847a955-a07c-4fc6-9b1a-5d4c65102860.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218526_1b5d9563-b837-4ee2-a013-c57e8aac7af3.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Ranger 2.0 EcoBlue e-4WD</model>
     <year>2025</year>
@@ -11445,16 +11365,16 @@
     <title>2025 Ford Transit Custom 2.0 EcoBlue AWD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218736/1099/ford-transit-custom-2-0-ecoblue-awd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_b398ec9e-cb68-47f9-ae11-1f65020bac5c.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218736_6a8ee67f-e759-4a12-a2ce-6c37bdadb902.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_b398ec9e-cb68-47f9-ae11-1f65020bac5c.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_d992aa00-ecba-419e-ba15-bd00b981a443.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_08e0f93d-81dd-4039-95b4-59f7cbf9ca10.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_c402db94-9af3-46a2-8ba3-edead40f2f29.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_7194716a-60b0-4723-b2c0-4349c2acc426.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_05f5d5cd-72cf-44e8-ad91-5b300c9230b2.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_b9a6344c-7e41-470d-b9a5-b6c97e631713.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_b57d1be7-afc7-4eae-8a07-0fb42a5a5b80.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_38da7810-2d27-4af4-aa7e-5c327003f4a2.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218736_6205e33e-f489-494d-851f-df61ec0e1393.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_38da7810-2d27-4af4-aa7e-5c327003f4a2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_1d0b5dac-2094-4f12-8361-2f09407d504c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_147167c6-83fd-4d77-a92c-ff51bfba0cd1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_1d152c14-714b-45c7-908d-5ffd012e27ab.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_09e2f42a-84be-4f73-a496-e6adceada821.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_469e03bb-e9f2-4c6d-b07b-11af32437dac.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_8ea8f9dd-728c-4a2f-8ad5-a29846b69e39.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218736_04cab99a-5942-43d9-93ea-8733401cf0c8.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Transit Custom 2.0 EcoBlue AWD</model>
     <year>2025</year>
@@ -11521,6 +11441,46 @@
     <vin>WF0RXXTA2RSJ58256</vin>
   </listing>
   <listing>
+    <vehicle_id>1218735</vehicle_id>
+    <title>2025 Ford Ranger 2.0 EcoBlue e-4WD</title>
+    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
+    <url>https://www.rohneselmer.no/biler/lager/1218735/1099/ford-ranger-2-0-ecoblue-e-4wd</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_8d5fefdd-b8bf-4df7-ac44-e27fe7ba7c1c.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218735_7023db2d-d364-4849-ae5e-5384bf36f6a1.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_8d5fefdd-b8bf-4df7-ac44-e27fe7ba7c1c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_4be175dd-25a1-4956-84ac-97fe7c197830.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_e4f8b4d1-46fe-42ed-990b-d19775fcf79b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_f2367374-9bc6-4cdf-9a3c-25b8d9f13f26.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_b57c154a-0195-458a-ab09-8c718532fe62.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_8fdd06b4-eb4f-48b2-a2fd-086d36804ece.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_7bfe730c-959b-4df1-abab-b5701629f5b1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_6ba26d21-2851-46a4-b4ad-081b97409332.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Ranger 2.0 EcoBlue e-4WD</model>
+    <year>2025</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Oslo</dealer_name>
+    <price>559900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>34950</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>DIESEL</fuel_type>
+    <exterior_color>Oransje</exterior_color>
+    <vin>6FPPXXMJ2PRG87116</vin>
+  </listing>
+  <listing>
     <vehicle_id>1219519</vehicle_id>
     <title>2025 Ford Transit Custom 2.0 EcoBlue AWD</title>
     <description>Denne arbeidshesten har nettopp ankommet våre lokaler! Varebil med personbilkomfort og masse utstyr. Denne står leveringsklar hos dagen hos oss! Vi har et ENORMT utvalg av disse og andre varebiler på lager til enhver tid! Pakkepris på fler av disse? Kontakt Michael på 97407948</description>
@@ -11559,46 +11519,6 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Hvit</exterior_color>
     <vin>WF0RXXTA2RSJ58273</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1218735</vehicle_id>
-    <title>2025 Ford Ranger 2.0 EcoBlue e-4WD</title>
-    <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
-    <url>https://www.rohneselmer.no/biler/lager/1218735/1099/ford-ranger-2-0-ecoblue-e-4wd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_7e4462d7-32ea-49ae-b013-d49e32b99377.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218735_a3b8932b-828b-4059-8a18-9728625d5480.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_7e4462d7-32ea-49ae-b013-d49e32b99377.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_da7cd29b-0b65-4240-9d7a-a6f42d4598b7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_8db04af1-4746-481f-b5f1-959cdf26f8d6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_6a02a6b4-3201-4af3-bd88-5fe2297442ec.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_a3ccfec0-cfc9-4528-8ffc-c93054fc11fa.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_9b61f2e8-f9a0-49b9-8b0d-7614e4ca3686.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_c974fba7-693c-4cf2-a220-bea58bac8eb8.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218735_8d269c50-4338-4d3b-bad6-38609f2fe6cc.jpg?s=1024</url></image>
-    <make>Ford</make>
-    <model>Ranger 2.0 EcoBlue e-4WD</model>
-    <year>2025</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Strømsveien 183 Alnabru</component>
-      <component name="city">Oslo</component>
-      <component name="region">Oslo</component>
-      <component name="postal_code">0664</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Oslo</dealer_name>
-    <price>569900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>34950</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>DIESEL</fuel_type>
-    <exterior_color>Oransje</exterior_color>
-    <vin>6FPPXXMJ2PRG87116</vin>
   </listing>
   <listing>
     <vehicle_id>1219028</vehicle_id>
@@ -11759,6 +11679,46 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Oransje</exterior_color>
     <vin>6FPPXXMJ2PRD34319</vin>
+  </listing>
+  <listing>
+    <vehicle_id>1220279</vehicle_id>
+    <title>2025 Ford Mustang Mach-E Mustang Mach-E GT</title>
+    <description>Ford Mustang Mach-E GT 2025 står leveringsklar i våre lokaler på Alnabru. Meget rå og svært velutstyrt helelektrisk SUV med firehjulstrekk, imponerende ytelser og høy komfort. GT-utgaven byr på sportslig design og kraftige ytelser, og bilen er blant annet utstyrt med Bang &amp; Olufsen premium lydanlegg, panorama glasstak, varmepumpe og 360° kamera. Denne må sees! Godt utstyrt facelift med varmepumpe! Bilen er behandlet med Ditec ultra. Nybilgaranti til: 25.09.2030 / 100000 km Batterigaranti til: 25.09.2033 / 160000 km Neste frist for EU-kontroll: 25.09.2029</description>
+    <url>https://www.rohneselmer.no/biler/lager/1220279/1099/ford-mustang-mach-e-mustang-mach-e-gt</url>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_e576cd51-4329-4e02-ada9-c86ab7188fca.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1220279_b797def6-d58f-4079-9d68-f7509c68aecf.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_e576cd51-4329-4e02-ada9-c86ab7188fca.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_3fe5ac71-3bf8-4451-83bb-e778a1104fd1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_d86a6d0c-ed9f-4af3-a6b3-08ac6fba89b9.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_05a310f7-a609-4021-8c15-2618767df77b.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_b1c032a4-cc16-41e5-883f-fc35ca98c057.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_71fbcbeb-1b37-49e6-a053-9f9cf894ca60.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_70edce5a-b82f-4790-9b11-4b2a5b20946f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1220279_3b4a227e-b083-4e88-aa38-46c62911d00c.jpg?s=1024</url></image>
+    <make>Ford</make>
+    <model>Mustang Mach-E Mustang Mach-E GT</model>
+    <year>2025</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Strømsveien 183 Alnabru</component>
+      <component name="city">Oslo</component>
+      <component name="region">Oslo</component>
+      <component name="postal_code">0664</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Oslo</dealer_name>
+    <price>569900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>19900</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>OTHER</fuel_type>
+    <exterior_color>Rød</exterior_color>
+    <vin>WF0TK4SX2SMA30881</vin>
   </listing>
   <listing>
     <vehicle_id>1218656</vehicle_id>
@@ -11925,16 +11885,16 @@
     <title>2025 Ford Ranger 2.0 EcoBlue e-4WD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218897/1099/ford-ranger-2-0-ecoblue-e-4wd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_520f5f24-a5ee-4640-86b1-92ca7ce8f294.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218897_42fa5573-7f8d-4e1b-93fe-8d4e6ca85e34.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_520f5f24-a5ee-4640-86b1-92ca7ce8f294.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_0a3619bf-cf55-4f7b-b54c-9eb69d43cfb4.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_6304aba7-249d-4718-b315-135622f54080.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_85d38f1a-5896-4afe-a4ac-dde1d75d2ff5.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_5764ad73-7d1d-438b-a70e-a1cc846238d3.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_098667b5-a55b-435d-828f-fec2dae5fa92.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_adf78115-0b10-4621-ad22-a952393524d7.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_dbd9c2d8-1b15-4ded-b0fa-e9dcb052a8a1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_491ff33e-241e-40c0-8658-1871784f881f.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218897_82909f46-3f04-4f38-a8e3-9f38426e7c3b.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_491ff33e-241e-40c0-8658-1871784f881f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_22e05acd-2e97-4979-a72f-d336c899f80d.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_928e5ac5-eb20-454a-9120-4d10182759ca.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_ac76464e-b9dd-47bb-bf9f-30a216b3bf36.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_a0ae761b-a37e-44f9-bb00-415bcbfbb1e1.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_ac0b1fce-c8ff-4d45-a7b6-d2d9089f8de9.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_4770cb59-f5e7-437a-8132-0b6567218e94.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218897_a595a7d6-e512-4477-9436-561e4a2f9bcd.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Ranger 2.0 EcoBlue e-4WD</model>
     <year>2025</year>
@@ -12245,16 +12205,16 @@
     <title>2024 Volkswagen Crafter 2.0 TDI 4Motion</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218236/1099/volkswagen-crafter-2-0-tdi-4motion</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_bfe1b06b-2372-42ae-8b21-f1ebc46a9b86.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218236_381218f1-2375-4bf1-9bfb-a3de5a2b8bf2.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_bfe1b06b-2372-42ae-8b21-f1ebc46a9b86.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_4c35272c-b2d5-4ea6-8838-cc42a4a839d1.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_598a1cdd-3d9a-43e1-941d-6ed34246e836.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_4e013110-e00b-473e-9441-30c474aa2ec0.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_dfce6859-770a-4380-b96f-d63fbac4bae3.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_02d50055-1d1d-4979-80f0-0b7673fbebab.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_f31b0366-8a26-4133-9ef3-ac5ee712cc38.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_b88deaf9-2666-4f36-a35a-ff738ad9e994.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_bb86ee8f-c8b2-4d05-937f-2bdd769a305c.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218236_df593489-a24e-4b84-bb63-6cd66fa394e6.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_bb86ee8f-c8b2-4d05-937f-2bdd769a305c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_9a491c20-5289-4735-8e97-f29da9d79891.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_21d949ae-a0f5-4de9-8f0c-b4cca12fa156.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_10cbd2e0-c9e0-4036-a06b-5682dc6e6bdf.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_79873cf4-9da2-4334-8a44-c6f94010314c.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_b2855a48-f19d-48e9-ae98-9ca40db537a6.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_2ceaf868-9c2d-4cc5-a629-6990a503f9e8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218236_beed4d15-6797-4888-a442-3918d97dfb2a.jpg?s=1024</url></image>
     <make>Volkswagen</make>
     <model>Crafter 2.0 TDI 4Motion</model>
     <year>2024</year>
@@ -12325,16 +12285,16 @@
     <title>2025 Ford Ranger 3.0 V6 EcoBlue e-4WD</title>
     <description>Meget flott og svært velutstyrt Ford Ranger Wildtrak med kraftig 3,0-liters V6-dieselmotor på 240 hk, firehjulstrekk og automatgir. Her får du en rå og allsidig pickup som kombinerer imponerende fremkommelighet og trekkapasitet med høy komfort og moderne teknologi. Bilen er utstyrt med blant annet skinninteriør, Bang &amp; Olufsen premium lydanlegg, 360° kamera, elektrisk plantrekk og innfelte Lazer LED-lys i grillen. En svært attraktiv kombinasjon av kraft, komfort og praktiske løsninger – både på jobb og fritid. Denne må sees!</description>
     <url>https://www.rohneselmer.no/biler/lager/1219007/1099/ford-ranger-3-0-v6-ecoblue-e-4wd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_f915eb10-6fdc-4210-b396-3f545a5b9f9d.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219007_a61854a6-b56e-4dd5-9429-5785da6766d7.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_f915eb10-6fdc-4210-b396-3f545a5b9f9d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_44062a2b-ce59-4087-9cf6-88386d15c48e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_2df8405b-61f7-4001-8895-af09d07c4430.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_5fcdd920-6305-4593-bc95-7e499ed0a210.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_9bff9b37-a58a-4365-900f-14789df5948d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_3c16c28e-df43-4e18-bd69-ba190d249572.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_1a4467b3-e46e-4986-b4e0-8beded499aa6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_2b43565a-90db-4155-9922-3cb602a33c88.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_e0237a5b-a060-4a26-89f2-4522ee0c2b17.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1219007_3ee22ecd-51f4-4ed6-a51c-2009573790b6.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_e0237a5b-a060-4a26-89f2-4522ee0c2b17.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_628d8eeb-fa60-4903-92bb-089074ac81e0.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_5573256b-c8e1-4fbf-86bf-e7efc4f984a9.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_a4d65637-611a-4ec4-8f64-01c01c74fbe3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_5956fd76-96cb-4d51-8049-d15f9965e8aa.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_95577a2f-a256-4568-97ab-6de8aa09bed3.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_4310d3a2-bf00-4615-836c-7169b577a952.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1219007_b011a039-2470-45d5-9f1a-389a7a167801.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Ranger 3.0 V6 EcoBlue e-4WD</model>
     <year>2025</year>
@@ -12565,16 +12525,16 @@
     <title>2025 Ford Ranger 3.0 V6 EcoBlue e-4WD</title>
     <description>Denne bilen inngår i vår Black Month kampanje, og du kan velge et av følgende alternativer inkludert ved kjøp: Fri frakt i Norge syd for Bodø.</description>
     <url>https://www.rohneselmer.no/biler/lager/1218317/1099/ford-ranger-3-0-v6-ecoblue-e-4wd</url>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_5a3b9734-268f-4ab5-a2d7-db6782a14208.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218317_642d1854-fda0-403e-9295-4845ee6f7a53.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_5a3b9734-268f-4ab5-a2d7-db6782a14208.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_2f0e8bd9-7c61-49b4-83c4-2c3555a68b5e.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_7501c600-b46b-4e25-bca1-515f0e6d6039.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_5e5ee422-783c-48c2-826e-f89ebd3a28a1.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_78b3af62-b115-46e3-abad-705874c58372.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_fa02618b-de9a-4894-aded-a75bd687a201.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_dff877b0-cfb5-4a2c-9806-7c258dda5a63.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_4572d92c-7b4b-4b44-9dc7-9d7dea256cc8.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_4379670e-d89d-4300-997e-ea7f783933b2.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1099/stockvehicles/1218317_5647026a-300c-4dc3-aa4d-a20f2829a44b.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_4379670e-d89d-4300-997e-ea7f783933b2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_0dc2cfeb-60ce-4885-900a-12d383598218.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_89d9a676-02f9-43de-89a9-bf9d79d409fb.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_1b03c72c-b488-4e3c-96f4-bacd81d30c1f.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_6dff0ecc-ae8b-4e29-abd5-1c3db2c31cdd.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_1e4af411-0736-4af3-99b8-cd2c9e86c1cc.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_7edd20ce-0ea1-48ff-a776-7a8740568f82.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1099/stockvehicles/1218317_346ebd0a-5b5d-4e29-9c02-10215e10f505.jpg?s=1024</url></image>
     <make>Ford</make>
     <model>Ranger 3.0 V6 EcoBlue e-4WD</model>
     <year>2025</year>
