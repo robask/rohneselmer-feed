@@ -2,8 +2,10 @@ name: Update Rohne Selmer Feed
 
 on:
   schedule:
-    - cron: '0 4 * * *'   # 05:00 norsk vintertid
-    - cron: '0 12 * * *'  # 13:00 norsk vintertid (ekstra forsøk)
+    - cron: '17 2 * * *'   # 03:17 norsk vintertid
+    - cron: '17 7 * * *'   # 08:17 norsk vintertid
+    - cron: '17 12 * * *'  # 13:17 norsk vintertid
+    - cron: '17 18 * * *'  # 19:17 norsk vintertid
   workflow_dispatch:
 
 permissions:
