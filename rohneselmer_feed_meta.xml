@@ -4401,46 +4401,6 @@
     <vin>YV1UZBABDJ1054643</vin>
   </listing>
   <listing>
-    <vehicle_id>1218667</vehicle_id>
-    <title>2024 Hyundai Kona Kona Electric Long Range</title>
-    <description>RøhneSelmer Asker og Bærum Stasjonsveien 20 1396 Asker og Bærum</description>
-    <url>https://www.rohneselmer.no/biler/lager/1218667/1099/hyundai-kona-kona-electric-long-range</url>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_52fa64e4-bcf8-4c70-98c2-6b8dc4000b16.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1100/stockvehicles/1218667_53b23020-ad6a-44af-a455-38fd1444e20e.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_52fa64e4-bcf8-4c70-98c2-6b8dc4000b16.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_c23761ec-83a0-462a-9690-638e3d75d2bf.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_ee0e3629-c3fe-48f1-ab69-b2efc9f32e76.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_fee78047-4c28-49b0-9cb7-e2ec0751f292.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_f6ea301c-d589-4cd2-9d01-9d847842cc39.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_c47d04ac-1442-44d0-97af-20ac33f39a14.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_458445af-b7dc-4dd2-a6d9-4ae9553f622d.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1218667_62c2f926-6a99-4092-809a-b726eb2ca43f.jpg?s=1024</url></image>
-    <make>Hyundai</make>
-    <model>Kona Electric Long Range</model>
-    <year>2024</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Stasjonsveien 20</component>
-      <component name="city">Asker og Bærum</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">1396</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Asker og Bærum</dealer_name>
-    <price>284900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>75000</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>OTHER</fuel_type>
-    <exterior_color>Grå</exterior_color>
-    <vin>TMAH081A8RJ009615</vin>
-  </listing>
-  <listing>
     <vehicle_id>1219896</vehicle_id>
     <title>2016 Volvo XC70 D4 AWD</title>
     <description>Praktisk og velutstyrt herregårdsvogn XC70 er på plass i våre lokaler! Her får du en bil med god bakkeklaring og mye ekstrautstyr! Denne står leveringsklar hos oss, RøhneSelmer bruktbil Lier!</description>
@@ -5202,9 +5162,9 @@
   </listing>
   <listing>
     <vehicle_id>1220644</vehicle_id>
-    <title>2026 BYD Dolphin Dolphin</title>
+    <title>2026 BYD Dolphin 60.4 kWh</title>
     <description>Lekker BYD Dolphin Design står leveringsklar i våre lokaler på Billingstad! Her får du den attraktive topputgaven Design, levert i stilrene Obsidian Black metallic med sort og grått interiør, et svært godt utstyrsnivå og solid nybilgaranti. Med 204 hestekrefter, en oppgitt rekkevidde på hele 427 km (WLTP) og overraskende gode plassforhold er dette en ypperlig bil til både daglig pendling og lengre kjøreturer. Vi har for tiden et stort utvalg av HELT nye BYD-modeller på lager for omgående levering. Bilene selges fortløpende, så ta gjerne kontakt for et konkurransedyktig tilbud på din neste BYD!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1220644/1099/byd-dolphin-dolphin</url>
+    <url>https://www.rohneselmer.no/biler/lager/1220644/1099/byd-dolphin-60-4-kwh</url>
     <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1220644_16773d8a-0440-494d-8ead-51a2a82ec56a.jpg?s=1024</url></image>
     <image><url>https://weudealerimagesprd.blob.core.windows.net/no1100/stockvehicles/1220644_2d8d308d-0b43-4ae0-84eb-e91aa76ad4d0.jpg</url></image>
     <image><url>https://live.dealer-asset.co/images/no1100/stockvehicles/1220644_16773d8a-0440-494d-8ead-51a2a82ec56a.jpg?s=1024</url></image>
@@ -5216,7 +5176,7 @@
     <image><url>https://live.dealer-asset.co/images/no1099/promotions/2_277_main.jpg?s=800</url></image>
     <image><url>https://live.dealer-asset.co/images/no1099/promotions/2_267_main.jpg?s=800</url></image>
     <make>BYD</make>
-    <model>Dolphin</model>
+    <model>Dolphin 60.4 kWh</model>
     <year>2026</year>
     <state_of_vehicle>USED</state_of_vehicle>
     <availability>in stock</availability>
