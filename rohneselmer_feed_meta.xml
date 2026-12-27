@@ -521,6 +521,46 @@
     <vin>SHSRE6790FU506673</vin>
   </listing>
   <listing>
+    <vehicle_id>1220298</vehicle_id>
+    <title>2008 BMW 3 Series 320i Sedan</title>
+    <description>Sportslig og helt riktig satt opp BMW E90 med gode kjøreegenskaper, M-Sport, styling og automatgir står leveringsklar hos RøhneSelmer Lier!</description>
+    <url>https://www.rohneselmer.no/biler/lager/1220298/1099/bmw-3-series-320i-sedan</url>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_5335a1ad-a4ae-4869-8902-d59abd4b9efc.jpg?s=1024</url></image>
+    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1220298_ad3c041f-e52a-400f-9a9f-6abbc7c16079.jpg</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_5335a1ad-a4ae-4869-8902-d59abd4b9efc.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_bf3ff0fc-6ffc-4af9-9485-cf52d47d55d2.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_69966fd9-40c4-423b-8f3e-f47e36b90336.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_fce59eb7-075f-4d24-bde4-34ab5af64c30.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_bc39f593-2dab-4dad-b776-a11570751436.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_b4986cd0-5f7a-4d19-93bf-d142735165b5.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_dd5f6043-fd25-4c32-9dc9-5c54bbcf30f6.jpg?s=1024</url></image>
+    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_f34a7af2-d56e-41d2-a58d-4cacb996ede4.jpg?s=1024</url></image>
+    <make>BMW</make>
+    <model>3 Series 320i Sedan</model>
+    <year>2008</year>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <availability>in stock</availability>
+    <address format="simple">
+      <component name="addr1">Industrigaten 1</component>
+      <component name="city">Drammen</component>
+      <component name="region">Viken</component>
+      <component name="postal_code">3400</component>
+      <component name="country">Norway</component>
+    </address>
+    <dealer_name>Lierstranda</dealer_name>
+    <price>99900</price>
+    <currency>NOK</currency>
+    <mileage>
+      <unit>KM</unit>
+      <value>139880</value>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <transmission>AUTOMATIC</transmission>
+    <fuel_type>GASOLINE</fuel_type>
+    <exterior_color>Grå</exterior_color>
+    <vin>WBAVF91050VG32020</vin>
+  </listing>
+  <listing>
     <vehicle_id>1219714</vehicle_id>
     <title>2016 Ford Mondeo 2.0 TDCi AWD</title>
     <description>Ford Mondeo 180HK AWD Automat står nå leveringsklar i våre lokaler på Lier. Dette er en romslig og komfortabel stasjonsvogn med firehjulstrekk, sterk 180 hestekrefters dieselmotor og smidig automatgirkasse. Bilen har god dokumentert servicehistorikk med hele 8 oppføringer, hvor både service og bytte av registerreim ble utført ved 171 832 km i september 2025. Utstyrt med blant annet drivstoffdrevet motor-/kupévarmer (Webasto) for varm bil på kalde vinterdager, og EU-godkjent helt frem til mai 2028!</description>
@@ -559,46 +599,6 @@
     <fuel_type>DIESEL</fuel_type>
     <exterior_color>Rød</exterior_color>
     <vin>WF0FXXWPCFFM68099</vin>
-  </listing>
-  <listing>
-    <vehicle_id>1220298</vehicle_id>
-    <title>2008 BMW 3 Series 320i Sedan</title>
-    <description>Sportslig og helt riktig satt opp BMW E90 med gode kjøreegenskaper, M-Sport, styling og automatgir står leveringsklar hos RøhneSelmer Lier!</description>
-    <url>https://www.rohneselmer.no/biler/lager/1220298/1099/bmw-3-series-320i-sedan</url>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_5335a1ad-a4ae-4869-8902-d59abd4b9efc.jpg?s=1024</url></image>
-    <image><url>https://weudealerimagesprd.blob.core.windows.net/no1188/stockvehicles/1220298_ad3c041f-e52a-400f-9a9f-6abbc7c16079.jpg</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_5335a1ad-a4ae-4869-8902-d59abd4b9efc.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_bf3ff0fc-6ffc-4af9-9485-cf52d47d55d2.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_69966fd9-40c4-423b-8f3e-f47e36b90336.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_fce59eb7-075f-4d24-bde4-34ab5af64c30.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_bc39f593-2dab-4dad-b776-a11570751436.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_b4986cd0-5f7a-4d19-93bf-d142735165b5.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_dd5f6043-fd25-4c32-9dc9-5c54bbcf30f6.jpg?s=1024</url></image>
-    <image><url>https://live.dealer-asset.co/images/no1188/stockvehicles/1220298_f34a7af2-d56e-41d2-a58d-4cacb996ede4.jpg?s=1024</url></image>
-    <make>BMW</make>
-    <model>3 Series 320i Sedan</model>
-    <year>2008</year>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <availability>in stock</availability>
-    <address format="simple">
-      <component name="addr1">Industrigaten 1</component>
-      <component name="city">Drammen</component>
-      <component name="region">Viken</component>
-      <component name="postal_code">3400</component>
-      <component name="country">Norway</component>
-    </address>
-    <dealer_name>Lierstranda</dealer_name>
-    <price>109900</price>
-    <currency>NOK</currency>
-    <mileage>
-      <unit>KM</unit>
-      <value>139880</value>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <transmission>AUTOMATIC</transmission>
-    <fuel_type>GASOLINE</fuel_type>
-    <exterior_color>Grå</exterior_color>
-    <vin>WBAVF91050VG32020</vin>
   </listing>
   <listing>
     <vehicle_id>1220332</vehicle_id>
